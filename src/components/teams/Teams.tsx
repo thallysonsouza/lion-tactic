@@ -5,7 +5,6 @@ import './Teams.css'
 export type TeamPlayer = { id?: string | number; name?: string; age?: number; skills?: Record<string, number | string>; [key: string]: unknown }
 export type TeamRecord = { id: string | number; name: string; level: number; players: TeamPlayer[]; createdAt?: string | Date; updatedAt?: string | Date; formation?: string; [key: string]: unknown }
 type Team = TeamRecord
-type Player = TeamPlayer
 const STORAGE_KEY = 'te-tools.teams'
 const MAX_TEAMS = 12
 

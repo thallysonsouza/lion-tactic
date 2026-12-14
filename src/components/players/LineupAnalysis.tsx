@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Activity, Shield, Users, X, RotateCcw, CheckCircle2, Info } from 'lucide-react'
+import { Activity, Shield, Users, X, RotateCcw, Info } from 'lucide-react'
 import type { TeamRecord, TeamPlayer } from '../teams/Teams'
 import './LineupAnalysis.css'
 

@@ -181,7 +181,6 @@ export function Auction() {
     streamRef.current?.getTracks().forEach(track => track.stop())
     streamRef.current = null
     setStream(null)
-    setProcessedPreview('')
   }
 
   async function handleUpload(file?: File) {
