@@ -1,0 +1,173 @@
+/* Album page — responsive fixed-workspace layout */
+.album-page {
+  --album-green: #69d99b;
+  --album-line: rgba(170, 207, 180, .13);
+  width: 100%;
+  height: calc(100dvh - var(--header-h) - var(--footer-h) - 92px);
+  min-height: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  overflow: hidden;
+  color: #e8eee9;
+}
+.album-page-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; min-width:0; }
+.album-heading-copy { min-width:0; }
+.album-eyebrow { display:flex; align-items:center; gap:8px; color:#7fa18a; font-size:8px; font-weight:800; letter-spacing:.18em; }
+.album-eyebrow svg { color:var(--album-green); }
+.album-heading-copy h1 { margin:5px 0 3px; color:#edf3ee; font:700 clamp(25px,2.5vw,36px)/.95 'Barlow Condensed','Arial Narrow',sans-serif; letter-spacing:.01em; }
+.album-heading-copy h1 em { color:var(--album-green); font-style:normal; }
+.album-heading-copy p { margin:0; color:#839187; font-size:10px; }
+.album-heading-actions { display:flex; align-items:center; gap:9px; }
+.album-match-pill { display:flex; align-items:center; gap:7px; padding:7px 9px; border:1px solid var(--album-line); border-radius:5px; color:#87958b; font-size:7px; font-weight:800; letter-spacing:.12em; white-space:nowrap; }
+.album-match-pill i,.album-trade-foot i { width:5px; height:5px; border-radius:50%; background:#64746a; }
+.album-match-pill.is-active { color:#9ce9b9; border-color:rgba(105,217,155,.25); background:rgba(105,217,155,.055); }
+.album-match-pill.is-active i,.album-trade-foot .active-dot { background:var(--album-green); box-shadow:0 0 8px var(--album-green); }
+.album-refresh { width:30px; height:30px; display:grid; place-items:center; border:1px solid var(--album-line); border-radius:6px; background:rgba(255,255,255,.025); color:#93a499; cursor:pointer; }
+.album-refresh:hover { color:var(--album-green); border-color:rgba(105,217,155,.3); }
+.album-tabs { display:flex; align-items:center; gap:5px; padding:3px; border:1px solid var(--album-line); border-radius:7px; background:rgba(12,20,15,.72); }
+.album-tabs button { height:29px; padding:0 14px; display:flex; align-items:center; gap:7px; border:0; border-radius:5px; background:transparent; color:#829187; font-size:8px; font-weight:800; letter-spacing:.11em; cursor:pointer; }
+.album-tabs button.active { background:linear-gradient(110deg,rgba(55,148,91,.28),rgba(43,111,68,.18)); color:#a5e9bd; box-shadow:inset 0 0 0 1px rgba(105,217,155,.15); }
+.album-tab-tag { padding:2px 4px; border-radius:3px; background:rgba(216,182,108,.13); color:#d8bb7b; font-size:6px; }
+.album-alert { min-height:28px; display:flex; align-items:center; gap:8px; padding:6px 10px; border-radius:5px; font-size:9px; }
+.album-alert.error { color:#eaa8a8; border:1px solid rgba(220,100,100,.2); background:rgba(150,40,40,.09); }
+.album-alert.success { color:#a5e8bd; border:1px solid rgba(105,217,155,.18); background:rgba(45,135,82,.08); }
+.album-content-layout { flex:1; min-height:0; display:grid; grid-template-rows:auto auto minmax(0,1fr); gap:10px; overflow:hidden; }
+.album-overview-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; }
+.album-progress-card,.album-trade-card { min-width:0; min-height:112px; padding:11px 14px; border:1px solid var(--album-line); border-radius:8px; background:linear-gradient(145deg,rgba(17,31,22,.9),rgba(11,18,13,.94)); }
+.album-card-label { display:flex; align-items:center; justify-content:space-between; color:#7f9485; font-size:7px; font-weight:800; letter-spacing:.15em; }
+.album-card-label > svg { color:var(--album-green); }
+.album-progress-main { display:flex; align-items:baseline; justify-content:space-between; margin:3px 0 5px; }
+.album-progress-main strong { color:#eaf2ec; font:700 25px/1 'Barlow Condensed','Arial Narrow',sans-serif; }
+.album-progress-main strong small { color:#829187; font-size:13px; font-weight:500; }
+.album-progress-main > span { color:#8ed9a8; font-size:7px; font-weight:800; letter-spacing:.1em; }
+.album-progress-track { height:5px; overflow:hidden; border-radius:99px; background:#202b23; }
+.album-progress-track i { display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,#277e4d,#78e5a4); box-shadow:0 0 12px rgba(105,217,155,.25); transition:width .2s ease; }
+.album-stat-row { display:grid; grid-template-columns:repeat(3,1fr); margin-top:8px; }
+.album-stat-row > div { display:grid; gap:2px; border-right:1px solid var(--album-line); }
+.album-stat-row > div:last-child { border:0; padding-left:10px; }
+.album-stat-row > div:nth-child(2) { padding-left:10px; }
+.album-stat-row span { color:#718177; font-size:6px; font-weight:800; letter-spacing:.12em; }
+.album-stat-row strong { color:#dfe9e2; font-size:12px; }
+.album-secure-label { display:flex; align-items:center; gap:5px; color:#6f927b; font-size:6px; }
+.album-secure-label svg { color:var(--album-green); }
+.album-field-label { display:block; margin:8px 0 5px; color:#829187; font-size:7px; font-weight:800; letter-spacing:.11em; }
+.album-trade-controls { display:grid; grid-template-columns:minmax(0,1fr) auto auto; align-items:center; gap:8px; }
+.album-trade-controls > input { min-width:0; height:29px; padding:0 9px; border:1px solid var(--album-line); border-radius:5px; outline:none; background:rgba(4,10,6,.55); color:#e8eee9; font:500 9px 'DM Sans',sans-serif; }
+.album-trade-controls > input:focus { border-color:rgba(105,217,155,.4); box-shadow:0 0 0 2px rgba(105,217,155,.07); }
+.album-trade-controls > input::placeholder { color:#59685e; }
+.album-toggle { display:flex; align-items:center; gap:6px; color:#95a399; font-size:7px; white-space:nowrap; cursor:pointer; }
+.album-toggle input { position:absolute; opacity:0; pointer-events:none; }
+.album-toggle > span { position:relative; width:25px; height:14px; border-radius:99px; background:#344138; transition:background .16s; }
+.album-toggle > span::after { content:''; position:absolute; left:2px; top:2px; width:10px; height:10px; border-radius:50%; background:#a0afa4; transition:transform .16s,background .16s; }
+.album-toggle input:checked + span { background:#277e4d; }
+.album-toggle input:checked + span::after { transform:translateX(11px); background:#d9ffe4; }
+.album-trade-controls > button { height:29px; padding:0 12px; border:1px solid rgba(105,217,155,.3); border-radius:5px; background:rgba(48,132,79,.2); color:#a7e9bd; font-size:7px; font-weight:800; letter-spacing:.1em; cursor:pointer; }
+.album-trade-controls > button:disabled { opacity:.5; cursor:wait; }
+.album-trade-foot { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:8px; color:#748579; font-size:6px; font-weight:800; letter-spacing:.09em; }
+.album-trade-foot > span { display:flex; align-items:center; gap:6px; }
+.album-reset-link { display:flex; align-items:center; gap:4px; border:0; background:none; color:#9a8074; font-size:6px; font-weight:800; letter-spacing:.08em; cursor:pointer; }
+.album-reset-link:hover { color:#e5a49a; }
+.album-collection-toolbar { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:7px 11px; border:1px solid var(--album-line); border-radius:7px; background:rgba(13,22,16,.76); }
+.album-collection-info > span { color:#708579; font-size:6px; font-weight:800; letter-spacing:.16em; }
+.album-collection-info h2 { margin:2px 0 1px; color:#e6eee8; font:700 17px/1 'Barlow Condensed','Arial Narrow',sans-serif; }
+.album-collection-info small { color:#78877d; font-size:6px; letter-spacing:.1em; }
+.album-collection-actions { display:flex; align-items:center; gap:5px; }
+.album-search { width:170px; height:29px; display:flex; align-items:center; gap:6px; padding:0 8px; border:1px solid var(--album-line); border-radius:5px; color:#728579; background:rgba(0,0,0,.15); }
+.album-search input { width:100%; min-width:0; border:0; outline:0; background:transparent; color:#e8eee9; font:500 8px 'DM Sans',sans-serif; }
+.album-search input::placeholder { color:#65746a; }
+.album-collection-arrow { width:29px; height:29px; display:grid; place-items:center; border:1px solid var(--album-line); border-radius:5px; background:rgba(255,255,255,.025); color:#a1b1a6; cursor:pointer; }
+.album-collection-arrow:hover:not(:disabled) { color:var(--album-green); border-color:rgba(105,217,155,.3); }
+.album-collection-arrow:disabled { opacity:.3; cursor:not-allowed; }
+.album-sticker-grid { min-height:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(0,1fr)); gap:8px; overflow:auto; padding:1px 2px 3px 1px; scrollbar-width:thin; scrollbar-color:rgba(105,217,155,.25) transparent; }
+.album-sticker-card { min-width:0; min-height:0; display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--album-line); border-radius:7px; background:linear-gradient(150deg,rgba(17,29,21,.9),rgba(10,16,12,.96)); transition:border-color .16s,transform .16s,background .16s; }
+.album-sticker-card:hover { transform:translateY(-2px); border-color:rgba(105,217,155,.28); }
+.album-sticker-card.obtained { border-color:rgba(105,217,155,.25); }
+.album-sticker-card.duplicate { border-color:rgba(216,182,108,.34); }
+.album-sticker-art { position:relative; min-height:0; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; overflow:hidden; background:radial-gradient(ellipse at 50% 48%,rgba(73,139,91,.12),transparent 70%); }
+.album-sticker-card.missing .album-sticker-art { filter:saturate(.3); opacity:.72; }
+.album-sticker-number { position:absolute; left:7px; top:6px; color:#8ca094; font:700 9px 'Barlow Condensed','Arial Narrow',sans-serif; }
+.album-sticker-emblem { width:clamp(26px,3vw,43px); height:clamp(26px,3vw,43px); display:grid; place-items:center; border:1px solid rgba(105,217,155,.22); border-radius:10px; color:#86dca4; background:rgba(105,217,155,.07); box-shadow:0 0 20px rgba(105,217,155,.06); }
+.album-sticker-card.duplicate .album-sticker-emblem { color:#ddc17c; border-color:rgba(216,182,108,.3); background:rgba(216,182,108,.07); }
+.album-sticker-state { color:#718779; font-size:6px; font-weight:800; letter-spacing:.12em; }
+.album-sticker-card.obtained .album-sticker-state { color:#8bdba5; }
+.album-sticker-card.duplicate .album-sticker-state { color:#d8bd7d; }
+.album-sticker-bottom { min-height:38px; display:flex; align-items:center; justify-content:space-between; gap:5px; padding:5px 7px; border-top:1px solid rgba(170,207,180,.09); background:rgba(255,255,255,.015); }
+.album-sticker-bottom > strong { min-width:0; overflow:hidden; color:#b8c6bc; font-size:7px; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
+.album-quantity-controls { flex-shrink:0; display:flex; align-items:center; gap:4px; }
+.album-quantity-controls button { width:19px; height:19px; display:grid; place-items:center; border:1px solid var(--album-line); border-radius:4px; background:rgba(255,255,255,.025); color:#9aaca0; cursor:pointer; }
+.album-quantity-controls button:hover:not(:disabled) { color:var(--album-green); border-color:rgba(105,217,155,.3); }
+.album-quantity-controls button:disabled { opacity:.25; cursor:not-allowed; }
+.album-quantity-controls span { min-width:10px; color:#dfe9e2; font-size:8px; font-weight:800; text-align:center; }
+.album-no-stickers { grid-column:1/-1; display:grid; place-items:center; color:#87978c; font-size:10px; }
+.album-footer { flex:0 0 19px; min-height:19px; display:flex; align-items:center; justify-content:space-between; gap:10px; border-top:1px solid rgba(182,211,190,.07); color:#65766b; font-size:6px; font-weight:700; letter-spacing:.13em; }
+.album-footer > span:first-child { display:flex; align-items:center; gap:6px; }
+.album-footer button { display:flex; align-items:center; gap:5px; border:0; background:none; color:#9fc5aa; font-size:6px; font-weight:800; letter-spacing:.1em; cursor:pointer; }
+.album-footer button:hover { color:var(--album-green); }
+.album-matches-panel { flex:1; position:relative; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; border:1px solid var(--album-line); border-radius:9px; background:radial-gradient(ellipse at 50% 35%,rgba(48,120,71,.15),transparent 50%),rgba(11,19,14,.82); text-align:center; }
+.album-match-orbit { position:absolute; border:1px solid rgba(105,217,155,.13); border-radius:50%; pointer-events:none; }
+.album-match-orbit.orbit-a { width:250px; height:100px; transform:rotate(-28deg); }
+.album-match-orbit.orbit-b { width:160px; height:190px; transform:rotate(35deg); }
+.album-matches-visual { width:90px; height:90px; display:grid; place-items:center; margin-bottom:18px; border:1px solid rgba(105,217,155,.22); border-radius:25px; background:rgba(105,217,155,.07); color:#8be4a9; box-shadow:0 0 50px rgba(105,217,155,.08); }
+.album-matches-panel > .album-eyebrow { z-index:1; }
+.album-matches-panel h2 { z-index:1; margin:10px 0 6px; color:#eaf1eb; font:700 28px 'Barlow Condensed','Arial Narrow',sans-serif; }
+.album-matches-panel p { z-index:1; max-width:430px; margin:0 20px 16px; color:#89988e; font-size:10px; line-height:1.7; }
+.album-matches-panel > button { z-index:1; display:flex; align-items:center; gap:8px; padding:9px 12px; border:1px solid rgba(105,217,155,.25); border-radius:5px; background:rgba(42,125,73,.14); color:#a5e8bd; font-size:7px; font-weight:800; letter-spacing:.1em; cursor:pointer; }
+.album-loading { height:100%; display:flex; align-items:center; justify-content:center; gap:10px; color:#8ca093; font-size:8px; font-weight:800; letter-spacing:.17em; }
+.album-loader { width:8px; height:8px; border-radius:50%; background:var(--album-green); box-shadow:0 0 12px var(--album-green); animation:album-pulse 1s infinite alternate; }
+@keyframes album-pulse { to { opacity:.25; transform:scale(.7); } }
+.album-modal-backdrop { position:fixed; inset:0; z-index:100; display:grid; place-items:center; padding:20px; background:rgba(0,0,0,.68); backdrop-filter:blur(8px); }
+.album-reset-modal { width:min(100%,380px); padding:23px; border:1px solid rgba(170,207,180,.2); border-radius:12px; background:linear-gradient(145deg,#17251b,#0b120e); box-shadow:0 25px 80px rgba(0,0,0,.55); }
+.album-reset-icon { width:40px; height:40px; display:grid; place-items:center; margin-bottom:14px; border:1px solid rgba(216,182,108,.25); border-radius:10px; color:#d8bb7b; background:rgba(216,182,108,.08); }
+.album-reset-modal h2 { margin:8px 0; color:#edf3ee; font:700 25px 'Barlow Condensed','Arial Narrow',sans-serif; }
+.album-reset-modal p { color:#91a096; font-size:10px; line-height:1.7; }
+.album-reset-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:19px; }
+.album-reset-actions button { height:34px; padding:0 13px; border-radius:5px; font-size:8px; font-weight:800; letter-spacing:.1em; cursor:pointer; }
+.album-reset-actions .cancel { border:1px solid var(--album-line); background:transparent; color:#a5b1a8; }
+.album-reset-actions .confirm { border:1px solid rgba(218,116,104,.35); background:rgba(158,56,48,.2); color:#efaaa2; }
+.album-reset-actions button:disabled { opacity:.5; cursor:wait; }
+
+@media (max-height: 760px) and (min-width: 681px) {
+  .album-page { gap:8px; height:calc(100dvh - var(--header-h) - var(--footer-h) - 78px); }
+  .album-progress-card,.album-trade-card { min-height:100px; padding:9px 12px; }
+  .album-overview-grid { gap:8px; }
+  .album-sticker-grid { gap:6px; }
+  .album-sticker-bottom { min-height:32px; padding:4px 5px; }
+  .album-collection-toolbar { min-height:48px; }
+}
+@media (max-width: 1050px) {
+  .album-sticker-grid { grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:repeat(3,minmax(0,1fr)); }
+  .album-page { min-height:520px; }
+}
+@media (max-width: 680px) {
+  .album-page { height:calc(100dvh - var(--header-h) - var(--footer-h) - 112px); min-height:440px; gap:8px; }
+  .album-page-heading { align-items:center; }
+  .album-heading-copy h1 { font-size:27px; }
+  .album-heading-copy p { max-width:245px; font-size:8px; }
+  .album-match-pill { font-size:6px; padding:6px; }
+  .album-refresh { width:27px; height:27px; }
+  .album-tabs button { flex:1; justify-content:center; height:27px; }
+  .album-overview-grid { grid-template-columns:1fr; gap:6px; }
+  .album-progress-card { min-height:91px; padding:8px 10px; }
+  .album-trade-card { min-height:95px; padding:8px 10px; }
+  .album-trade-controls { grid-template-columns:minmax(0,1fr) auto; }
+  .album-trade-controls > button { grid-column:2; }
+  .album-toggle { grid-column:1; grid-row:2; }
+  .album-trade-foot { margin-top:5px; }
+  .album-collection-toolbar { min-height:49px; padding:6px 8px; }
+  .album-collection-info h2 { font-size:15px; }
+  .album-search { width:100px; }
+  .album-search input { font-size:7px; }
+  .album-sticker-grid { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; grid-auto-rows:110px; gap:6px; }
+  .album-sticker-emblem { width:30px; height:30px; }
+  .album-sticker-emblem svg { width:18px; }
+  .album-sticker-bottom > strong { font-size:7px; }
+  .album-footer { font-size:5px; }
+  .album-footer > span:nth-child(2) { display:none; }
+  .album-matches-panel h2 { font-size:23px; }
+  .album-matches-panel p { font-size:9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .album-loader { animation:none; }
+  .album-sticker-card,.album-progress-track i { transition:none; }
+}

@@ -1,0 +1,973 @@
+.training-player-selection {
+  position: relative;
+
+  min-width: 0;
+
+  padding: 13px;
+
+  border: 1px solid rgba(105, 217, 155, 0.13);
+
+  border-radius: 13px;
+
+  background: linear-gradient(145deg, rgba(18, 29, 21, 0.96), rgba(13, 21, 16, 0.92));
+
+  box-shadow:
+    0 6px 22px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+  overflow: visible;
+}
+
+.training-player-selection::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  background: radial-gradient(
+    circle at top,
+    rgba(105, 217, 155, 0.045),
+    transparent 65%
+  );
+
+  pointer-events: none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.training-player-selection-header {
+  position: relative;
+
+  z-index: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-bottom: 9px;
+}
+
+.training-player-selection-title {
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+}
+
+.training-player-selection-icon {
+  width: 34px;
+
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: 1px solid rgba(105, 217, 155, 0.18);
+
+  border-radius: 9px;
+
+  background: rgba(105, 217, 155, 0.055);
+
+  color: #69d99b;
+}
+
+.training-player-selection-title small {
+  display: block;
+
+  color: #69d99b;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.8px;
+}
+
+.training-player-selection-title h2 {
+  margin-top: 1px;
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1.1;
+}
+
+/* =========================
+   HEADER ACTIONS
+========================= */
+
+.training-player-selection-header-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  height: 28px;
+
+  flex-shrink: 0;
+}
+
+/* =========================
+   SELECTED STATUS
+========================= */
+
+.training-player-selection-status {
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 0 8px;
+
+  border: 1px solid rgba(105, 217, 155, 0.15);
+
+  border-radius: 7px;
+
+  background: rgba(105, 217, 155, 0.035);
+
+  color: #999999;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+/* =========================
+   VIEW PLAYER
+========================= */
+
+.training-player-selection-view {
+  width: 28px;
+
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  border: 1px solid rgba(105, 217, 155, 0.15);
+
+  border-radius: 7px;
+
+  background: rgba(105, 217, 155, 0.035);
+
+  color: #888888;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.training-player-selection-view:hover {
+  border-color: rgba(105, 217, 155, 0.3);
+
+  background: rgba(105, 217, 155, 0.08);
+
+  color: #69d99b;
+
+  transform: translateY(-1px);
+}
+
+/* =========================
+   MAIN ROW
+========================= */
+
+.training-player-selection-main {
+  position: relative;
+
+  z-index: 5;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    78px;
+
+  gap: 7px;
+
+  align-items: stretch;
+}
+
+/* =========================
+   SELECTOR
+========================= */
+
+.training-player-selection-selector {
+  position: relative;
+
+  min-width: 0;
+}
+
+.training-player-selection-button {
+  width: 100%;
+
+  min-height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding: 8px 10px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 8px;
+
+  background: #111111;
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.training-player-selection-button:hover,
+.training-player-selection-button.open {
+  border-color: rgba(105, 217, 155, 0.3);
+
+  background: #151515;
+}
+
+.training-player-selection-button.open {
+  box-shadow: 0 0 0 2px rgba(105, 217, 155, 0.055);
+}
+
+.training-player-selection-button-content {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.training-player-selection-button strong {
+  overflow: hidden;
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.training-player-selection-button span {
+  overflow: hidden;
+
+  color: #777777;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.training-player-selection-button > svg {
+  flex-shrink: 0;
+
+  color: #777777;
+
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.training-player-selection-button.open > svg {
+  transform: rotate(180deg);
+
+  color: #69d99b;
+}
+
+/* =========================
+   OVR
+========================= */
+
+.training-player-selection-ovr {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 6px;
+
+  border: 1px solid rgba(105, 217, 155, 0.16);
+
+  border-radius: 8px;
+
+  background: rgba(105, 217, 155, 0.035);
+}
+
+.training-player-selection-ovr span {
+  color: #777777;
+
+  font-size: 7px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+}
+
+.training-player-selection-ovr strong {
+  margin-top: 2px;
+
+  color: #69d99b;
+
+  font-size: 15px;
+
+  font-weight: 900;
+
+  line-height: 1;
+}
+
+/* =========================
+   PLAYER SOURCE MENU
+========================= */
+
+.training-player-selection-mode-menu {
+  position: absolute;
+
+  top: calc(100% + 5px);
+
+  left: 0;
+
+  right: 0;
+
+  z-index: 100;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+
+  padding: 7px;
+
+  border: 1px solid rgba(105, 217, 155, 0.18);
+
+  border-radius: 10px;
+
+  background: linear-gradient(180deg, #292929 0%, #191919 100%);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.42),
+    0 0 0 1px rgba(105, 217, 155, 0.03);
+}
+
+.training-player-selection-dropdown-title {
+  padding: 5px 7px 6px;
+
+  color: #666666;
+
+  font-size: 7px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+
+  text-transform: uppercase;
+}
+
+/* =========================
+   MODE OPTION
+========================= */
+
+.training-player-selection-mode-option {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 8px;
+
+  border: 1px solid transparent;
+
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.training-player-selection-mode-option:hover {
+  border-color: rgba(105, 217, 155, 0.12);
+
+  background: rgba(105, 217, 155, 0.045);
+}
+
+.training-player-selection-mode-icon {
+  width: 28px;
+
+  height: 28px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: 1px solid rgba(105, 217, 155, 0.14);
+
+  border-radius: 7px;
+
+  background: rgba(105, 217, 155, 0.035);
+
+  color: #69d99b;
+}
+
+.training-player-selection-mode-option > div:last-child {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.training-player-selection-mode-option strong {
+  color: #ffffff;
+
+  font-size: 9px;
+
+  font-weight: 700;
+}
+
+.training-player-selection-mode-option span {
+  color: #777777;
+
+  font-size: 7px;
+
+  font-weight: 500;
+
+  line-height: 1.3;
+}
+
+/* =========================
+   EXISTING PLAYERS / TEAMS
+========================= */
+
+.training-player-selection-dropdown {
+  position: absolute;
+
+  top: calc(100% + 5px);
+
+  left: 0;
+
+  right: 0;
+
+  z-index: 100;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+
+  max-height: 360px;
+
+  padding: 7px;
+
+  border: 1px solid rgba(105, 217, 155, 0.18);
+
+  border-radius: 10px;
+
+  background: linear-gradient(180deg, #292929 0%, #191919 100%);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.42),
+    0 0 0 1px rgba(105, 217, 155, 0.03);
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  scrollbar-width: thin;
+
+  scrollbar-color: rgba(105, 217, 155, 0.35) rgba(255, 255, 255, 0.04);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+.training-player-selection-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.training-player-selection-dropdown::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.035);
+
+  border-radius: 10px;
+}
+
+.training-player-selection-dropdown::-webkit-scrollbar-thumb {
+  background: rgba(105, 217, 155, 0.28);
+
+  border-radius: 10px;
+}
+
+.training-player-selection-dropdown::-webkit-scrollbar-thumb:hover {
+  background: rgba(105, 217, 155, 0.5);
+}
+
+/* =========================
+   TEAM HEADER
+========================= */
+
+.training-player-selection-dropdown-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 5px 7px 7px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  margin-bottom: 2px;
+}
+
+.training-player-selection-dropdown-header button {
+  width: 24px;
+
+  height: 24px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 6px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  color: #888888;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.training-player-selection-dropdown-header button:hover {
+  border-color: rgba(105, 217, 155, 0.2);
+
+  background: rgba(105, 217, 155, 0.04);
+
+  color: #69d99b;
+}
+
+.training-player-selection-dropdown-header > div {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1px;
+}
+
+.training-player-selection-dropdown-header span {
+  color: #666666;
+
+  font-size: 7px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+}
+
+.training-player-selection-dropdown-header strong {
+  overflow: hidden;
+
+  color: #dddddd;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+/* =========================
+   TEAM OPTION
+========================= */
+
+.training-player-selection-team-option {
+  width: 100%;
+
+  min-height: 47px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding: 8px;
+
+  border: 1px solid transparent;
+
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.training-player-selection-team-option:hover {
+  border-color: rgba(105, 217, 155, 0.12);
+
+  background: rgba(105, 217, 155, 0.045);
+
+  transform: translateX(1px);
+}
+
+.training-player-selection-team-option.selected {
+  border-color: rgba(105, 217, 155, 0.18);
+
+  background: rgba(105, 217, 155, 0.055);
+}
+
+.training-player-selection-team-info {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.training-player-selection-team-info strong {
+  overflow: hidden;
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.training-player-selection-team-info span {
+  color: #777777;
+
+  font-size: 7px;
+
+  font-weight: 600;
+}
+
+.training-player-selection-team-option > svg {
+  flex-shrink: 0;
+
+  color: #777777;
+
+  transform: rotate(-90deg);
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.training-player-selection-team-option:hover > svg {
+  color: #69d99b;
+
+  transform: rotate(-90deg) translateY(1px);
+}
+
+/* =========================
+   PLAYER OPTION
+========================= */
+
+.training-player-selection-option {
+  width: 100%;
+
+  min-height: 44px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding: 8px;
+
+  border: 1px solid transparent;
+
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.training-player-selection-option:hover,
+.training-player-selection-option.selected {
+  border-color: rgba(105, 217, 155, 0.12);
+
+  background: rgba(105, 217, 155, 0.045);
+}
+
+.training-player-selection-option:hover {
+  transform: translateX(1px);
+}
+
+.training-player-selection-option > div {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.training-player-selection-option > div strong {
+  overflow: hidden;
+
+  color: #ffffff;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.training-player-selection-option > div span {
+  color: #777777;
+
+  font-size: 7px;
+
+  font-weight: 600;
+
+  line-height: 1.2;
+}
+
+.training-player-selection-option > div small {
+  color: #5f5f5f;
+
+  font-size: 7px;
+
+  font-weight: 600;
+
+  line-height: 1.2;
+}
+
+.training-player-selection-option > strong {
+  flex-shrink: 0;
+
+  color: #69d99b;
+
+  font-size: 11px;
+
+  font-weight: 800;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.training-player-selection-empty {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  padding: 20px 12px;
+
+  text-align: center;
+}
+
+.training-player-selection-empty svg {
+  color: #69d99b;
+
+  margin-bottom: 2px;
+}
+
+.training-player-selection-empty strong {
+  color: #bbbbbb;
+
+  font-size: 9px;
+
+  font-weight: 700;
+}
+
+.training-player-selection-empty span {
+  max-width: 240px;
+
+  color: #666666;
+
+  font-size: 7px;
+
+  line-height: 1.4;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+  .training-player-selection-main {
+    grid-template-columns: 1fr;
+  }
+
+  .training-player-selection-ovr {
+    min-height: 42px;
+
+    flex-direction: row;
+
+    gap: 6px;
+
+    justify-content: flex-start;
+
+    padding: 8px 10px;
+  }
+
+  .training-player-selection-ovr strong {
+    margin-top: 0;
+  }
+}
+
+
+/* Player details modal adapted for LionTactic 2.0 */
+.training-player-modal-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  display: grid; place-items: center; padding: 20px;
+  background: rgba(0,0,0,.76); backdrop-filter: blur(7px);
+}
+.training-player-modal {
+  width: min(680px, 100%); max-height: min(82vh, 760px); overflow: auto;
+  padding: 22px; border: 1px solid rgba(105,217,155,.2); border-radius: 16px;
+  color: #f5f5f5; background: linear-gradient(180deg,#242424,#171717);
+  box-shadow: 0 24px 80px rgba(0,0,0,.55);
+}
+.training-player-modal-header { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:20px; }
+.training-player-modal-header small { color:#85d9a1; letter-spacing:.12em; font-size:10px; }
+.training-player-modal-header h2 { margin:5px 0 0; font-size:22px; }
+.training-player-modal-header button { border:0; background:transparent; color:#aaa; font-size:28px; cursor:pointer; line-height:1; }
+.training-player-modal-meta { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-bottom:18px; }
+.training-player-modal-meta span { display:flex; flex-direction:column; gap:5px; padding:12px; border:1px solid rgba(255,255,255,.08); border-radius:10px; color:#aaa; font-size:11px; }
+.training-player-modal-meta strong { color:#fff; font-size:15px; }
+.training-player-modal-skills { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+.training-player-modal-skills div { display:flex; justify-content:space-between; gap:12px; padding:9px 11px; border-radius:8px; background:rgba(255,255,255,.045); font-size:12px; }
+.training-player-modal-skills span { color:#aaa; text-transform:capitalize; }
+.training-player-modal-skills strong { color:#8fe0a8; }
+@media(max-width:520px) { .training-player-modal-meta { grid-template-columns:1fr; } .training-player-modal-skills { grid-template-columns:1fr; } }

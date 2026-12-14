@@ -1,0 +1,783 @@
+.competition-hub,.competition-create,.competition-workspace{width:100%;height:100%;min-height:0;overflow-y:auto;padding:8px 12px 28px;color:var(--text-primary);scrollbar-width:thin;scrollbar-color:#4a4a4a transparent}
+.competition-page-heading,.competition-section-heading,.competition-card-top,.competition-content-heading,.competition-room-header,.competition-room-identity,.competition-toolbar,.competition-card-meta,.competition-card-footer,.competition-progress-label,.competition-match-footer,.competition-calendar-toolbar,.competition-fixture,.competition-admin-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.competition-page-heading{margin-bottom:22px}.competition-eyebrow{display:flex;align-items:center;gap:7px;color:#70d5a5;font-size:10px;font-weight:850;letter-spacing:1.4px}.competition-page-heading h1,.competition-room-header h1{margin:6px 0;font-size:clamp(25px,2.6vw,34px);letter-spacing:-.7px}.competition-page-heading p,.competition-section-heading p,.competition-room-header p,.competition-content-heading p,.competition-admin-heading p{color:var(--text-secondary);font-size:13px;line-height:1.5}.competition-primary-btn,.competition-secondary-btn,.competition-back{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:10px 14px;font-size:12px;font-weight:800;text-decoration:none;cursor:pointer;transition:.18s}.competition-primary-btn{border:1px solid #e3c45a;background:linear-gradient(180deg,#e8cf72,#70d5a5);color:#151515;box-shadow:0 5px 16px #70d5a520}.competition-primary-btn:hover{filter:brightness(1.07);transform:translateY(-1px)}.competition-primary-btn:disabled{opacity:.4;cursor:not-allowed}.competition-secondary-btn,.competition-back{border:1px solid var(--border);background:var(--surface,rgba(255,255,255,.035));color:var(--text-primary)}.competition-secondary-btn:hover,.competition-back:hover{border-color:#70d5a5}.competition-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}.competition-stat-card{min-width:0;padding:15px 16px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.competition-stat-top{display:flex;align-items:center;justify-content:space-between;color:var(--text-secondary);font-size:11px;font-weight:700}.competition-stat-top svg{color:#70d5a5}.competition-stat-card>strong{display:block;margin:8px 0 3px;font-size:27px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}.competition-stat-card small{color:var(--text-secondary);font-size:10px}.competition-panel{padding:17px;border:1px solid var(--border);border-radius:13px;background:rgba(255,255,255,.022)}.competition-section-heading{margin-bottom:15px}.competition-section-heading h2,.competition-content-heading h2{font-size:17px;letter-spacing:-.2px}.competition-count,.competition-step{padding:5px 8px;border:1px solid var(--border);border-radius:6px;color:var(--text-secondary);font-size:9px;font-weight:800;letter-spacing:.7px}.competition-toolbar{margin:15px 0;flex-wrap:wrap}.competition-filter-tabs,.match-filters{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.competition-filter-tabs button,.match-filters button{border:1px solid transparent;border-radius:7px;background:transparent;padding:8px 10px;color:var(--text-secondary);font-size:11px;font-weight:700;cursor:pointer}.competition-filter-tabs button.active,.match-filters button.active{border-color:#70d5a5;background:#70d5a5;color:#e3c45a}.competition-filter-tabs i{margin-left:6px;padding:2px 5px;border-radius:10px;background:#70d5a5;color:#e3c45a;font-size:9px;font-style:normal}.competition-search{display:flex;align-items:center;gap:8px;min-width:210px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;color:var(--text-secondary)}.competition-search input{width:100%;border:0;outline:0;background:transparent;color:var(--text-primary);font-size:11px}.competition-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.competition-card{min-width:0;padding:14px;border:1px solid var(--border);border-radius:11px;background:rgba(0,0,0,.10);transition:.18s}.competition-card:hover{border-color:#70d5a566;transform:translateY(-2px)}.competition-emblem,.competition-room-emblem,.competition-invitation-icon{display:grid;place-items:center;width:38px;height:38px;border:1px solid #70d5a544;border-radius:10px;background:#70d5a512;color:#70d5a5}.competition-status{display:inline-flex;align-items:center;justify-content:center;padding:5px 8px;border-radius:6px;background:#ffffff0a;color:var(--text-secondary);font-size:9px;font-weight:800;white-space:nowrap}.status-in-progress,.status-completed,.status-validated{background:#1b9a6418;color:#56c994}.status-registration,.status-scheduled{background:#70d5a518;color:#70d5a5}.status-under-review,.status-pending,.status-awaiting-admin{background:#d78a3018;color:#e5a85d}.status-rescheduled{background:#548bd018;color:#82b6ef}.competition-card h3{margin:12px 0 3px;font-size:16px}.competition-season{color:var(--text-secondary);font-size:10px}.competition-season span{padding:0 4px}.competition-card-meta{justify-content:flex-start;gap:14px;margin:14px 0;color:var(--text-secondary);font-size:10px}.competition-card-meta span{display:flex;align-items:center;gap:5px}.competition-progress-label{margin-bottom:6px;color:var(--text-secondary);font-size:9px}.competition-progress-label b{color:var(--text-primary)}.competition-progress{height:5px;overflow:hidden;border-radius:9px;background:#ffffff12}.competition-progress i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#70d5a5,#e5cb69)}.competition-card-footer{margin:10px 0 12px;color:var(--text-secondary);font-size:9px}.competition-open-link{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border);color:#70d5a5;text-decoration:none;font-size:11px;font-weight:800}.competition-empty{padding:25px;color:var(--text-secondary);font-size:12px}.competition-invitation-row{display:flex;align-items:center;gap:13px;margin-top:14px;padding:13px 15px;border:1px solid #70d5a535;border-radius:11px;background:#70d5a509}.competition-invitation-row>div:nth-child(2){flex:1}.competition-invitation-row strong{font-size:12px}.competition-invitation-row p{margin-top:3px;color:var(--text-secondary);font-size:10px}.competition-back{margin-bottom:18px;padding:7px 10px}.competition-form-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,.8fr);gap:14px}.competition-form-panel{display:grid;gap:17px}.competition-field{display:grid;gap:7px;color:var(--text-secondary);font-size:11px;font-weight:700}.competition-field input,.competition-field select{width:100%;min-height:40px;padding:9px 11px;border:1px solid var(--border);border-radius:8px;outline:0;background:#ffffff08;color:var(--text-primary);font:inherit}.competition-field input:focus,.competition-field select:focus{border-color:#70d5a5}.competition-field select option{background:#202020}.competition-choice-row{display:flex;gap:8px}.competition-choice-row button{flex:1;min-height:39px;border:1px solid var(--border);border-radius:8px;background:#ffffff06;color:var(--text-secondary);font-size:11px;font-weight:700;cursor:pointer}.competition-choice-row button.selected{border-color:#70d5a5;background:#70d5a516;color:#e2c35b}.competition-date-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.competition-form-actions{display:flex;justify-content:flex-end;gap:8px;padding-top:12px;border-top:1px solid var(--border)}.competition-capacity-panel{align-self:start}.competition-capacity-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:#70d5a516;color:#70d5a5}.competition-capacity-panel h3{margin:13px 0 6px;font-size:16px}.competition-capacity-panel>p{color:var(--text-secondary);font-size:11px;line-height:1.6}.competition-capacity-result{display:grid;gap:9px;margin-top:18px;padding:12px;border-radius:9px;background:#ffffff07}.competition-capacity-result span{color:var(--text-secondary);font-size:10px}.competition-capacity-result strong{font-size:13px}.competition-capacity-result small{color:var(--text-secondary);font-size:10px;font-weight:500}.competition-note{display:flex;gap:8px;margin-top:14px;color:var(--text-secondary);font-size:10px;line-height:1.5}.competition-note svg{flex-shrink:0;color:#70d5a5}.competition-room-header{padding:5px 2px 15px}.competition-room-identity{justify-content:flex-start}.competition-room-emblem{width:48px;height:48px}.competition-room-header h1{font-size:23px;margin:3px 0}.competition-room-header p{font-size:10px}.competition-room-header p span{padding:0 4px;color:#70d5a5}.competition-main-nav{display:flex;align-items:center;gap:3px;overflow-x:auto;padding:5px;margin-bottom:17px;border:1px solid var(--border);border-radius:10px;background:rgba(255,255,255,.025);scrollbar-width:none}.competition-main-nav::-webkit-scrollbar{display:none}.competition-main-nav a{display:flex;align-items:center;justify-content:center;gap:7px;flex:1;min-width:max-content;padding:10px 11px;border:1px solid transparent;border-radius:7px;color:var(--text-secondary);text-decoration:none;font-size:10px;font-weight:750;white-space:nowrap}.competition-main-nav a:hover{background:#ffffff08;color:var(--text-primary)}.competition-main-nav a.active{border-color:#70d5a555;background:#70d5a517;color:#e2c35b}.competition-main-nav a.admin-nav-link{margin-left:auto;border-left:1px solid var(--border);border-radius:7px 7px 7px 7px;color:#70d5a5}.competition-content{display:grid;gap:14px}.competition-content-heading{margin-bottom:0}.competition-date-chip{display:flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid var(--border);border-radius:7px;color:var(--text-secondary);font-size:10px}.competition-stat-grid-four{grid-template-columns:repeat(4,minmax(0,1fr));margin:0}.competition-dashboard-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:13px}.next-match-panel,.round-progress-panel,.dashboard-results,.dashboard-top-three{min-width:0}.competition-matchup{display:flex;align-items:center;justify-content:space-around;padding:18px 4px}.competition-club{display:grid;justify-items:center;gap:6px;min-width:90px}.competition-club-badge{display:grid;place-items:center;width:43px;height:43px;border:1px solid #70d5a544;border-radius:50%;background:#70d5a512;color:#70d5a5}.competition-club-badge.opponent{border-color:#6689b744;background:#6689b714;color:#8bb1e0}.competition-club strong{font-size:11px}.competition-club small{color:var(--text-secondary);font-size:9px}.competition-versus{display:grid;justify-items:center;gap:6px}.competition-versus b{color:#70d5a5;font-size:16px}.competition-versus span{color:var(--text-secondary);font-size:9px}.competition-match-footer{padding-top:10px;border-top:1px solid var(--border);color:var(--text-secondary);font-size:10px}.competition-match-footer span{display:flex;align-items:center;gap:6px}.competition-match-footer b{color:var(--text-primary)}.competition-round-number{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:#70d5a518;color:#70d5a5;font-size:14px;font-weight:900}.competition-round-progress{display:flex;align-items:baseline;gap:7px;margin:15px 0 10px}.competition-round-progress strong{font-size:29px}.competition-round-progress small{color:var(--text-secondary);font-size:14px}.competition-round-progress span{color:var(--text-secondary);font-size:10px}.competition-mini-stats{display:flex;justify-content:space-between;gap:5px;margin-top:12px;color:var(--text-secondary);font-size:9px}.dashboard-results,.dashboard-top-three{grid-column:span 1}.competition-section-heading>a{display:flex;align-items:center;gap:3px;color:#70d5a5;text-decoration:none;font-size:10px;font-weight:750}.competition-result-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 0;border-top:1px solid var(--border)}.competition-result-row>div{display:flex;align-items:center;gap:7px;min-width:0;font-size:10px}.competition-result-row>div span{color:var(--text-secondary);font-size:9px}.competition-result-row>div b{white-space:nowrap}.competition-result-row>strong{font-size:12px;white-space:nowrap}.competition-result-row em{font-size:9px;font-style:normal}.result-win{color:#58c994}.result-draw{color:#70d5a5}.competition-top-row{display:grid;grid-template-columns:25px 1fr auto;align-items:center;gap:9px;padding:10px 0;border-top:1px solid var(--border);font-size:10px}.competition-top-row>b{color:var(--text-secondary)}.competition-top-row>b.gold{color:#e1c25b}.competition-top-row strong{font-variant-numeric:tabular-nums}.competition-calendar-toolbar{justify-content:flex-start;margin-bottom:14px}.competition-calendar-toolbar>div{display:grid;gap:3px;min-width:120px;text-align:center}.competition-calendar-toolbar>div strong{font-size:13px}.competition-calendar-toolbar>div small{color:var(--text-secondary);font-size:9px}.competition-calendar-toolbar>.competition-status{margin-left:auto}.competition-icon-btn{display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--border);border-radius:7px;background:#ffffff06;color:var(--text-secondary);cursor:pointer}.competition-fixture-list{display:grid}.competition-fixture{justify-content:flex-start;padding:13px 2px;border-top:1px solid var(--border)}.fixture-number{width:25px;color:var(--text-secondary);font-size:10px;font-weight:800}.fixture-teams{display:flex;align-items:center;gap:9px;flex:1;font-size:11px}.fixture-teams span{color:var(--text-secondary);font-size:9px}.competition-fixture .competition-icon-btn{margin-left:4px}.competition-recovery-banner{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid #70d5a53d;border-radius:10px;background:#70d5a50b;color:#70d5a5}.competition-recovery-banner div{display:grid;gap:3px}.competition-recovery-banner b{font-size:11px}.competition-recovery-banner span{color:var(--text-secondary);font-size:10px}.match-filters{margin:0}.competition-table-wrap{overflow-x:auto}.competition-table{width:100%;border-collapse:collapse;white-space:nowrap}.competition-table th{padding:11px 10px;color:var(--text-secondary);font-size:9px;letter-spacing:.6px;text-align:right;border-bottom:1px solid var(--border)}.competition-table th:nth-child(2),.competition-table td:nth-child(2){text-align:left}.competition-table td{padding:12px 10px;border-bottom:1px solid var(--border);font-size:11px;text-align:right;font-variant-numeric:tabular-nums}.competition-table tr:last-child td{border-bottom:0}.competition-table .top-position td:first-child .table-rank{color:#70d5a5}.table-club{font-weight:800}.competition-table-legend{display:flex;gap:15px;padding-top:12px;color:var(--text-secondary);font-size:9px}.competition-podium{display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:8px 0}.podium-card{display:grid;justify-items:center;gap:6px;width:31%;padding:13px 8px;border:1px solid var(--border);border-radius:10px;background:#ffffff05;color:var(--text-secondary)}.podium-card svg{color:#b8b8b8}.podium-card.first{padding-top:20px;padding-bottom:20px;border-color:#70d5a566;background:#70d5a512;color:#70d5a5}.podium-card.first svg{color:#e4c45a}.podium-card.third svg{color:#b77b50}.podium-card small{font-size:8px;font-weight:800}.podium-card b{color:var(--text-primary);font-size:10px}.podium-card strong{font-size:12px}.competition-participant-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.competition-participant-card{display:flex;align-items:center;gap:9px;min-width:0;padding:12px;border:1px solid var(--border);border-radius:10px;background:#ffffff04}.competition-participant-card .competition-club-badge{width:34px;height:34px;flex-shrink:0}.competition-participant-card>div:nth-child(2){display:grid;gap:4px;min-width:0;flex:1}.competition-participant-card b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}.competition-participant-card small{color:var(--text-secondary);font-size:9px}.competition-participant-card>span{color:#70d5a5;font-size:10px;font-weight:800}.competition-timeline{display:grid;gap:0}.competition-timeline-item{position:relative;display:flex;gap:13px;padding:0 0 19px 5px}.competition-timeline-item:before{position:absolute;top:12px;bottom:-2px;left:9px;width:1px;background:var(--border);content:''}.competition-timeline-item:last-child:before{display:none}.competition-timeline-item>i{z-index:1;width:9px;height:9px;margin-top:4px;border:2px solid #70d5a5;border-radius:50%;background:#202020}.competition-timeline-item>div{display:grid;gap:4px}.competition-timeline-item small,.competition-timeline-item span{color:var(--text-secondary);font-size:9px}.competition-timeline-item b{font-size:11px}.competition-admin-area{display:grid;gap:16px}.competition-admin-heading{padding:4px 2px}.competition-admin-heading h2{margin:5px 0;font-size:21px}.competition-admin-tag{padding:6px 9px;border:1px solid #70d5a544;border-radius:6px;color:#70d5a5;font-size:9px;font-weight:850;letter-spacing:.7px}.competition-admin-layout{display:grid;grid-template-columns:185px minmax(0,1fr);gap:13px;align-items:start}.competition-admin-nav{display:grid;gap:4px;padding:7px;border:1px solid var(--border);border-radius:11px;background:#ffffff03}.competition-admin-nav a{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid transparent;border-radius:7px;color:var(--text-secondary);text-decoration:none;font-size:10px;font-weight:700}.competition-admin-nav a.active{border-color:#70d5a544;background:#70d5a513;color:#70d5a5}.competition-admin-content{min-width:0;padding:16px;border:1px solid var(--border);border-radius:12px;background:#ffffff02}.competition-admin-content .competition-section-heading{align-items:flex-start}.competition-admin-content .competition-section-heading h3{font-size:15px}.competition-admin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}.competition-admin-stats>div{display:grid;gap:5px;padding:12px;border:1px solid var(--border);border-radius:9px;background:#ffffff04}.competition-admin-stats strong{font-size:20px;color:#70d5a5}.competition-admin-stats span{color:var(--text-secondary);font-size:9px}.competition-admin-queue{padding:13px;border:1px solid var(--border);border-radius:10px}.competition-admin-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--border)}.competition-admin-row>div{display:grid;gap:4px}.competition-admin-row b{font-size:11px}.competition-admin-row span{color:var(--text-secondary);font-size:9px}.competition-admin-row .competition-secondary-btn{padding:7px 9px;font-size:9px}
+@media(max-width:1100px){.competition-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.competition-participant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.competition-main-nav a{padding:9px 8px;font-size:9px}.competition-main-nav a span{display:none}.competition-main-nav a svg{width:18px;height:18px}}
+@media(max-width:760px){.competition-hub,.competition-create,.competition-workspace{padding:5px 3px 22px}.competition-page-heading{align-items:flex-start;flex-direction:column}.competition-stat-grid{gap:7px}.competition-stat-card{padding:11px}.competition-stat-card>strong{font-size:22px}.competition-card-grid{grid-template-columns:1fr}.competition-form-layout,.competition-dashboard-grid{grid-template-columns:1fr}.competition-stat-grid-four{grid-template-columns:repeat(2,minmax(0,1fr))}.competition-admin-layout{grid-template-columns:1fr}.competition-admin-nav{display:flex;overflow-x:auto}.competition-admin-nav a{white-space:nowrap}.competition-admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.competition-main-nav{justify-content:flex-start}.competition-main-nav a{flex:0 0 auto;min-width:42px}.competition-main-nav a span{display:inline}.competition-main-nav a{font-size:9px}.competition-participant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.competition-invitation-row{flex-wrap:wrap}.competition-invitation-row .competition-secondary-btn{margin-left:50px}.competition-room-header{align-items:flex-start}.competition-room-header>.competition-status{margin-top:8px}}
+@media(max-width:480px){.competition-date-grid{grid-template-columns:1fr}.competition-filter-tabs{width:100%;overflow-x:auto;flex-wrap:nowrap}.competition-filter-tabs button{white-space:nowrap}.competition-search{width:100%}.competition-main-nav a span{display:none}.competition-main-nav a{min-width:40px}.competition-participant-grid{grid-template-columns:1fr}.competition-fixture{gap:7px}.fixture-teams{gap:5px;font-size:9px}.competition-fixture .competition-status{font-size:8px;padding:4px 5px}.competition-admin-row{align-items:flex-start}.competition-admin-row .competition-secondary-btn{white-space:nowrap}.competition-table th,.competition-table td{padding:10px 8px}}
+
+/* Competition hub actions and live calendar-capacity form */
+.competition-card-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding-top:9px;border-top:1px solid var(--border)}
+.competition-card-actions .competition-open-link{margin:0;padding:0;border:0}
+.competition-remove-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid #d56c6c44;border-radius:7px;background:#d56c6c0b;color:#df9292;font-size:10px;font-weight:750;cursor:pointer}
+.competition-remove-btn:hover{border-color:#d56c6c99;background:#d56c6c18}
+.competition-local-notice{display:flex;align-items:center;gap:8px;margin:0 0 12px;padding:9px 11px;border:1px solid #70d5a544;border-radius:8px;background:#70d5a50c;color:var(--text-secondary);font-size:10px}
+.competition-weekday-heading{display:grid;gap:4px}
+.competition-weekday-heading small,.competition-field-hint{color:var(--text-secondary);font-size:10px;font-weight:400}
+.competition-weekday-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:9px}
+.competition-weekday{display:grid;place-items:center;min-height:38px;border:1px solid var(--border);border-radius:8px;background:#ffffff04;color:var(--text-secondary);font-size:10px;font-weight:800;cursor:pointer}
+.competition-weekday input{position:absolute;opacity:0;pointer-events:none}
+.competition-weekday.selected{border-color:#70d5a599;background:#70d5a518;color:#e1c25b}
+.competition-field-hint{display:block;margin-top:5px}
+.competition-capacity-equation{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px;padding-top:11px;border-top:1px solid var(--border);color:var(--text-secondary);font-size:10px}
+.competition-capacity-equation b{color:var(--text-primary);font-variant-numeric:tabular-nums}
+.competition-capacity-maximum{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding:12px;border:1px solid #70d5a555;border-radius:9px;background:#70d5a50e}
+.competition-capacity-maximum small{color:var(--text-secondary);font-size:10px}
+.competition-capacity-maximum strong{color:#e1c25b;font-size:25px}
+.competition-form-error{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid #d56c6c55;border-radius:8px;background:#d56c6c10;color:#e39b9b;font-size:11px}
+@media(max-width:600px){.competition-weekday-grid{gap:4px}.competition-weekday{min-height:34px;font-size:9px}.competition-card-actions .competition-open-link{font-size:10px}}
+
+/* Create Competition: full-width form and season selection */
+.competition-form-layout{display:block;width:100%}
+.competition-form-panel-wide{width:100%;max-width:none;padding:20px}
+.competition-form-panel-wide>.competition-field{margin-bottom:17px}
+.competition-season-heading{display:grid;gap:4px}
+.competition-season-heading>span{font-weight:700}
+.competition-season-heading small{color:var(--text-secondary);font-size:10px;font-weight:400}
+.competition-season-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.competition-season-option{display:grid;gap:8px;min-width:0;padding:13px 14px;border:1px solid var(--border);border-radius:10px;background:#ffffff04;color:var(--text-primary);text-align:left;cursor:pointer;transition:.18s}
+.competition-season-option:hover{border-color:#70d5a577}
+.competition-season-option.selected{border-color:#70d5a5;background:#70d5a513;box-shadow:inset 0 0 0 1px #70d5a533}
+.competition-season-option:disabled{opacity:.55;cursor:wait}
+.competition-season-option-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.competition-season-option-top b{font-size:12px}
+.competition-season-current{padding:3px 6px;border-radius:5px;background:#70d5a51c;color:#e1c25b;font-size:8px;font-weight:850;letter-spacing:.5px}
+.competition-season-option>strong{font-size:15px;font-variant-numeric:tabular-nums}
+.competition-season-option>small{color:var(--text-secondary);font-size:9px}
+.competition-season-loading{grid-column:1/-1;padding:13px;color:var(--text-secondary);font-size:11px}
+.competition-create-options-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.competition-participant-capacity-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,240px);align-items:end;gap:14px}
+.competition-inline-capacity{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:19px;padding:12px 14px;border:1px solid #70d5a555;border-radius:9px;background:#70d5a50e}
+.competition-inline-capacity span,.competition-inline-capacity small{color:var(--text-secondary);font-size:10px}
+.competition-inline-capacity strong{color:#e1c25b;font-size:24px;font-variant-numeric:tabular-nums}
+.competition-form-panel-wide .competition-form-actions{position:sticky;bottom:0;z-index:2;margin:4px -20px -20px;padding:13px 20px 20px;border-top:1px solid var(--border);background:var(--surface, #151515);border-radius:0 0 13px 13px}
+@media(max-width:760px){.competition-create-options-grid{grid-template-columns:1fr;gap:0}.competition-participant-capacity-row{grid-template-columns:1fr}.competition-inline-capacity{margin-top:-8px;margin-bottom:14px}.competition-season-options{grid-template-columns:1fr}.competition-form-panel-wide{padding:14px}.competition-form-panel-wide .competition-form-actions{margin:4px -14px -14px;padding:12px 14px 14px}}
+
+/* Create Competition v4: compact single-screen form with custom dates inside the selected season */
+.competition-create{padding-top:4px;padding-bottom:8px;overflow-y:auto}
+.competition-create .competition-back{margin-bottom:8px;padding:6px 9px}
+.competition-create .competition-page-heading{margin-bottom:10px}
+.competition-create .competition-page-heading h1{margin:3px 0;font-size:clamp(22px,2vw,29px)}
+.competition-create .competition-page-heading p{font-size:11px}
+.competition-form-panel-wide{padding:14px 16px}
+.competition-form-panel-wide .competition-section-heading{margin-bottom:9px}
+.competition-form-panel-wide .competition-section-heading h2{font-size:15px}
+.competition-form-panel-wide .competition-section-heading p{font-size:10px}
+.competition-form-panel-wide>.competition-field{margin-bottom:9px;gap:5px}
+.competition-form-panel-wide .competition-field input,.competition-form-panel-wide .competition-field select{min-height:34px;padding:7px 9px;font-size:11px}
+.competition-season-heading{gap:2px}
+.competition-season-options{gap:8px;margin-top:7px}
+.competition-season-option{gap:4px;padding:8px 10px}
+.competition-season-option>strong{font-size:12px}
+.competition-season-option>small{font-size:8px}
+.competition-custom-season-dates{gap:10px;margin-top:8px}
+.competition-custom-season-dates .competition-field{gap:4px}
+.competition-create-options-grid{gap:12px}
+.competition-create-options-grid .competition-field{gap:5px}
+.competition-create-options-grid .competition-choice-row button{min-height:33px;font-size:10px}
+.competition-weekday-grid{gap:5px;margin-top:6px}
+.competition-weekday{min-height:31px}
+.competition-participant-capacity-row{gap:10px}
+.competition-inline-capacity{margin-bottom:17px;padding:8px 11px}
+.competition-inline-capacity strong{font-size:20px}
+.competition-form-panel-wide .competition-form-actions{position:sticky;bottom:0;margin:4px -16px -14px;padding:9px 16px 10px;background:var(--surface, #151515);box-shadow:0 -8px 16px rgba(0,0,0,.18)}
+.competition-form-panel-wide .competition-form-actions .competition-primary-btn,.competition-form-panel-wide .competition-form-actions .competition-secondary-btn{padding:8px 12px}
+@media(max-height:820px) and (min-width:761px){
+  .competition-create .competition-page-heading{margin-bottom:7px}
+  .competition-form-panel-wide{padding:11px 14px}
+  .competition-form-panel-wide>.competition-field{margin-bottom:7px}
+  .competition-season-option{padding:6px 9px}
+  .competition-weekday{min-height:28px}
+  .competition-form-panel-wide .competition-form-actions{margin-bottom:-11px;padding-bottom:8px}
+}
+@media(max-width:760px){
+  .competition-form-panel-wide{padding:12px}
+  .competition-form-panel-wide .competition-form-actions{margin:4px -12px -12px;padding:9px 12px}
+  .competition-custom-season-dates{grid-template-columns:1fr 1fr}
+}
+
+/* v5: compact floating participant selector; the menu overlays the form instead of shifting it. */
+.competition-participant-capacity-row{align-items:end}
+.competition-floating-select{position:relative;width:100%;z-index:5}
+.competition-floating-select.is-open{z-index:30}
+.competition-floating-trigger{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:34px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:#ffffff08;color:var(--text-primary);font:inherit;font-size:11px;text-align:left;cursor:pointer}
+.competition-floating-trigger:hover,.competition-floating-select.is-open .competition-floating-trigger{border-color:#70d5a5}
+.competition-floating-trigger:disabled{opacity:.5;cursor:not-allowed}
+.competition-floating-chevron{transform:rotate(90deg);color:var(--text-secondary);transition:transform .15s}
+.competition-floating-select.is-open .competition-floating-chevron{transform:rotate(-90deg);color:#70d5a5}
+.competition-floating-menu{position:absolute;left:0;right:0;bottom:calc(100% + 6px);z-index:50;max-height:220px;overflow-y:auto;padding:5px;border:1px solid #70d5a566;border-radius:9px;background:#191a1d;box-shadow:0 12px 30px #000b;scrollbar-width:thin;scrollbar-color:#70d5a5 transparent}
+.competition-floating-menu button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:29px;padding:6px 9px;border:0;border-radius:6px;background:transparent;color:#e7e7e7;font-size:10px;text-align:left;cursor:pointer}
+.competition-floating-menu button:hover,.competition-floating-menu button.selected{background:#70d5a51c;color:#e4c45a}
+.competition-floating-menu button svg{color:#70d5a5}
+/* Slightly tighter vertical rhythm to keep the action bar in view on standard desktop screens. */
+.competition-create{overflow:visible}
+.competition-create .competition-page-heading{margin-bottom:6px}
+.competition-create .competition-back{margin-bottom:5px}
+.competition-form-panel-wide{padding:10px 13px}
+.competition-form-panel-wide .competition-section-heading{margin-bottom:6px}
+.competition-form-panel-wide>.competition-field{margin-bottom:6px}
+.competition-season-options{margin-top:5px;gap:6px}
+.competition-season-option{padding:5px 8px;gap:2px}
+.competition-season-option-top b{font-size:10px}
+.competition-season-option>strong{font-size:11px}
+.competition-season-option>small{font-size:7px}
+.competition-custom-season-dates{margin-top:5px;gap:8px}
+.competition-form-panel-wide .competition-field input{min-height:30px;padding:5px 8px;font-size:10px}
+.competition-create-options-grid{gap:9px}
+.competition-create-options-grid .competition-choice-row button{min-height:29px;padding:5px 8px;font-size:9px}
+.competition-weekday-heading{gap:2px}
+.competition-weekday-heading small,.competition-field-hint{font-size:9px}
+.competition-weekday-grid{margin-top:4px;gap:4px}
+.competition-weekday{min-height:26px;font-size:9px}
+.competition-participant-capacity-row{gap:8px}
+.competition-inline-capacity{margin-bottom:14px;padding:6px 9px}
+.competition-inline-capacity strong{font-size:18px}
+.competition-form-panel-wide .competition-form-actions{margin-top:3px;padding-top:7px;padding-bottom:7px}
+@media(max-height:900px) and (min-width:761px){
+  .competition-create .competition-page-heading h1{font-size:23px}
+  .competition-create .competition-page-heading p{font-size:10px}
+  .competition-form-panel-wide{padding:8px 11px}
+  .competition-form-panel-wide>.competition-field{margin-bottom:5px}
+  .competition-season-option{padding:4px 7px}
+  .competition-weekday{min-height:24px}
+  .competition-form-panel-wide .competition-form-actions{padding-top:6px;padding-bottom:6px}
+}
+@media(max-width:760px){
+  .competition-floating-menu{max-height:180px}
+  .competition-create{overflow-y:auto}
+}
+
+/* v5: compact floating participant selector; the menu overlays the form instead of shifting it. */
+.competition-participant-capacity-row{align-items:end}
+.competition-floating-select{position:relative;width:100%;z-index:5}
+.competition-floating-select.is-open{z-index:30}
+.competition-floating-trigger{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:34px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:#ffffff08;color:var(--text-primary);font:inherit;font-size:11px;text-align:left;cursor:pointer}
+.competition-floating-trigger:hover,.competition-floating-select.is-open .competition-floating-trigger{border-color:#70d5a5}
+.competition-floating-trigger:disabled{opacity:.5;cursor:not-allowed}
+.competition-floating-chevron{transform:rotate(90deg);color:var(--text-secondary);transition:transform .15s}
+.competition-floating-select.is-open .competition-floating-chevron{transform:rotate(-90deg);color:#70d5a5}
+.competition-floating-menu{position:absolute;left:0;right:0;bottom:calc(100% + 6px);z-index:50;max-height:220px;overflow-y:auto;padding:5px;border:1px solid #70d5a566;border-radius:9px;background:#191a1d;box-shadow:0 12px 30px #000b;scrollbar-width:thin;scrollbar-color:#70d5a5 transparent}
+.competition-floating-menu button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:29px;padding:6px 9px;border:0;border-radius:6px;background:transparent;color:#e7e7e7;font-size:10px;text-align:left;cursor:pointer}
+.competition-floating-menu button:hover,.competition-floating-menu button.selected{background:#70d5a51c;color:#e4c45a}
+.competition-floating-menu button svg{color:#70d5a5}
+/* Tighter vertical rhythm to keep the action bar visible on standard desktop screens. */
+.competition-create{overflow:visible}
+.competition-create .competition-page-heading{margin-bottom:6px}
+.competition-create .competition-back{margin-bottom:5px}
+.competition-form-panel-wide{padding:10px 13px}
+.competition-form-panel-wide .competition-section-heading{margin-bottom:6px}
+.competition-form-panel-wide>.competition-field{margin-bottom:6px}
+.competition-season-options{margin-top:5px;gap:6px}
+.competition-season-option{padding:5px 8px;gap:2px}
+.competition-season-option-top b{font-size:10px}
+.competition-season-option>strong{font-size:11px}
+.competition-season-option>small{font-size:7px}
+.competition-custom-season-dates{margin-top:5px;gap:8px}
+.competition-form-panel-wide .competition-field input{min-height:30px;padding:5px 8px;font-size:10px}
+.competition-create-options-grid{gap:9px}
+.competition-create-options-grid .competition-choice-row button{min-height:29px;padding:5px 8px;font-size:9px}
+.competition-weekday-heading{gap:2px}
+.competition-weekday-heading small,.competition-field-hint{font-size:9px}
+.competition-weekday-grid{margin-top:4px;gap:4px}
+.competition-weekday{min-height:26px;font-size:9px}
+.competition-participant-capacity-row{gap:8px}
+.competition-inline-capacity{margin-bottom:14px;padding:6px 9px}
+.competition-inline-capacity strong{font-size:18px}
+.competition-form-panel-wide .competition-form-actions{margin-top:3px;padding-top:7px;padding-bottom:7px}
+@media(max-height:900px) and (min-width:761px){
+  .competition-create .competition-page-heading h1{font-size:23px}
+  .competition-create .competition-page-heading p{font-size:10px}
+  .competition-form-panel-wide{padding:8px 11px}
+  .competition-form-panel-wide>.competition-field{margin-bottom:5px}
+  .competition-season-option{padding:4px 7px}
+  .competition-weekday{min-height:24px}
+  .competition-form-panel-wide .competition-form-actions{padding-top:6px;padding-bottom:6px}
+}
+@media(max-width:760px){
+  .competition-floating-menu{max-height:180px}
+  .competition-create{overflow-y:auto}
+}
+
+/* Workspace header simplification: return action replaces the large competition identity banner. */
+.competition-workspace-topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 9px;min-height:30px}
+.competition-return-button{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid var(--border);border-radius:8px;background:rgba(255,255,255,.035);color:var(--text-primary);font-size:10px;font-weight:800;text-decoration:none;transition:border-color .16s,background .16s}
+.competition-return-button:hover{border-color:#70d5a5;background:#70d5a512;color:#e2c35b}
+.competition-workspace-status{padding:5px 8px;border-radius:6px;background:#1b9a6418;color:#56c994;font-size:9px;font-weight:800}
+.competition-workspace .competition-main-nav{margin-bottom:12px}
+.competition-workspace .competition-content{gap:12px}
+@media(max-width:760px){.competition-workspace-topbar{margin-bottom:7px}.competition-return-button{padding:6px 8px}}
+
+/* Return-to-competitions action is part of the horizontal competition tabs. */
+.competition-main-nav .competition-nav-back{display:flex;align-items:center;justify-content:center;gap:6px;flex:0 0 auto;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:rgba(255,255,255,.035);color:var(--text-primary);font-size:10px;font-weight:800;text-decoration:none;white-space:nowrap}
+.competition-main-nav .competition-nav-back:hover{border-color:#70d5a5;background:#70d5a512;color:#e2c35b}
+.competition-main-nav .competition-nav-back svg{flex-shrink:0}
+@media(max-width:1100px){.competition-main-nav .competition-nav-back span{display:inline}.competition-main-nav .competition-nav-back{padding:9px 8px}}
+@media(max-width:480px){.competition-main-nav .competition-nav-back span{display:inline}.competition-main-nav .competition-nav-back{min-width:unset}}
+
+/* Competition creation: compact inline navigation and season selector */
+.competition-create-card-heading{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px}
+.competition-back-inline{white-space:nowrap;padding:6px 9px;font-size:10px}
+.competition-create-card-heading h2{margin:0}
+.competition-create-card-heading p{margin:2px 0 0}
+.competition-season-compact{gap:5px!important}
+.competition-season-compact .competition-season-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.competition-season-compact .competition-season-heading small{font-size:9px;color:var(--text-secondary)}
+.competition-season-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.competition-season-switch button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:7px 10px;border:1px solid var(--border);border-radius:7px;background:#ffffff04;color:var(--text-primary);cursor:pointer;text-align:left}
+.competition-season-switch button.selected{border-color:#70d5a5;background:#70d5a513;color:#e3c45a}
+.competition-season-switch button span{font-size:10px;font-weight:800}
+.competition-season-switch button small{font-size:9px;color:var(--text-secondary);white-space:nowrap}
+.competition-season-switch button:disabled{opacity:.55;cursor:wait}
+
+/* Participants: configured slots, robot placeholders and real entrants */
+.participants-heading{margin-bottom:8px}
+.participants-count{display:flex;align-items:baseline;gap:4px;padding:6px 10px;border:1px solid var(--border);border-radius:7px;color:var(--text-secondary);font-size:10px}
+.participants-count strong{color:#70d5a5;font-size:17px;font-variant-numeric:tabular-nums}
+.participants-summary{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:0 0 12px;color:var(--text-secondary);font-size:10px}
+.participants-summary span{display:inline-flex;align-items:center;gap:5px}
+.participants-summary svg{color:#70d5a5}
+.participants-started{color:#58c994!important}
+.participants-admin-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#ffffff03;color:var(--text-secondary);font-size:10px}
+.participants-admin-actions .competition-secondary-btn{padding:6px 9px;font-size:10px}
+.participants-add-form{display:grid;grid-template-columns:1fr 1fr auto;gap:7px;margin-bottom:12px;padding:10px;border:1px solid var(--border);border-radius:9px;background:#ffffff04}
+.participants-add-form input{min-width:0;padding:8px 9px;border:1px solid var(--border);border-radius:7px;background:#ffffff05;color:var(--text-primary);font-size:10px;outline:none}
+.participants-add-form .competition-primary-btn{padding:7px 13px;font-size:10px}
+.competition-participant-card.is-robot{border-style:dashed;background:#ffffff02}
+.competition-participant-card.is-robot .competition-club-badge{border:1px dashed #70d5a577;background:#70d5a50b;color:#70d5a5}
+.competition-participant-card.is-robot>div:nth-child(2) b{color:var(--text-secondary)}
+.competition-participant-card.is-robot>span{color:var(--text-secondary)}
+.competition-participant-card.is-real .competition-club-badge{color:#70d5a5}
+@media(max-width:760px){.competition-create-card-heading{grid-template-columns:1fr auto}.competition-create-card-heading .competition-back-inline{grid-column:1/-1;justify-self:start}.competition-season-switch button{align-items:flex-start;flex-direction:column;gap:3px}.participants-add-form{grid-template-columns:1fr}.participants-admin-actions{align-items:flex-start;flex-direction:column}}
+
+
+/* v9: compact participant invitation and paginated robot slots */
+.participants-content{min-width:0}
+.participants-admin-actions-compact{margin:0 0 9px;padding:6px 9px;min-height:36px}
+.participants-invite-form{grid-template-columns:minmax(0,1fr) auto;gap:7px;margin:0 0 8px;padding:7px}
+.participants-invite-form input{min-height:32px;padding:6px 9px;font-size:10px}
+.participants-invite-form .competition-primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:6px 12px;font-size:10px}
+.participants-invite-message{margin:0 0 8px;padding:7px 9px;border:1px solid #d56c6c55;border-radius:7px;background:#d56c6c10;color:#e39b9b;font-size:10px}
+.participants-invite-message.success{border-color:#58c99455;background:#58c9940d;color:#70d5a5}
+.participants-page-tile{justify-content:center;min-height:58px;border:1px solid #70d5a566;background:#70d5a50c;color:#70d5a5;cursor:pointer}
+.participants-page-tile:hover{border-color:#70d5a5;background:#70d5a518}
+.participants-page-tile.next{flex-direction:row;gap:8px}
+.participants-page-tile.previous{flex-direction:row;gap:8px}
+.participants-page-arrow-back{transform:rotate(180deg)}
+.participants-page-indicator{margin-top:9px;color:var(--text-secondary);font-size:9px;text-align:right}
+@media(max-width:760px){.participants-invite-form{grid-template-columns:minmax(0,1fr) auto}.participants-page-tile{min-height:52px}}
+
+
+/* v10: always-visible invite row, floating toast, revised participant pagination */
+.participants-invite-form-always{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;margin:0 0 9px;padding:7px;align-items:center}
+.participants-invite-form-always input{min-width:0;min-height:32px;padding:6px 9px;font-size:10px}
+.participants-invite-form-always .competition-primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:6px 12px;font-size:10px}
+.participants-invite-toast{position:fixed;top:112px;right:28px;z-index:10050;display:flex;align-items:center;gap:14px;max-width:min(440px,calc(100vw - 32px));padding:10px 13px;border:1px solid #d56c6c77;border-radius:9px;background:#171713;box-shadow:0 12px 32px #0009;color:#f0b0a8;font-size:11px;line-height:1.4}
+.participants-invite-toast.success{border-color:#58c99477;color:#8ce0b7}
+.participants-invite-toast button{border:0;background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0 2px}
+.participants-page-tile{min-height:58px}
+@media(max-width:760px){.participants-invite-form-always{grid-template-columns:minmax(0,1fr) auto}.participants-invite-toast{top:82px;right:12px}.participants-page-tile{min-height:52px}}
+
+
+/* v11: creator-only invitation section */
+.participants-invite-section{margin:0 0 10px;padding:10px 11px 9px;border:1px solid #70d5a540;border-radius:11px;background:linear-gradient(115deg,#70d5a50d,transparent 55%)}
+.participants-invite-heading{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.participants-invite-heading-icon{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border:1px solid #70d5a555;border-radius:9px;background:#70d5a512;color:#70d5a5}
+.participants-invite-heading h2{margin:0;color:var(--text-primary);font-size:14px;font-weight:700;line-height:1.2}
+.participants-invite-heading p{margin:3px 0 0;color:var(--text-secondary);font-size:10px;line-height:1.35}
+.participants-invite-owner-tag{margin-left:auto;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;padding:5px 7px;border:1px solid #70d5a545;border-radius:6px;color:#70d5a5;font-size:8px;font-weight:800;letter-spacing:.06em}
+.participants-invite-section .participants-invite-form-always{margin:0;padding:0;border:0;background:transparent}
+@media(max-width:600px){.participants-invite-heading{gap:7px}.participants-invite-heading-icon{width:30px;height:30px;flex-basis:30px}.participants-invite-heading p{max-width:230px}.participants-invite-owner-tag{font-size:7px;padding:4px}}
+
+
+/* v13: compact, paginated league table built from competition participant slots */
+.standings-content{padding-top:0}
+.standings-panel-paginated{padding:14px 16px 12px}
+.standings-titlebar{display:flex;align-items:center;gap:11px;min-height:48px;margin:0 0 10px}
+.standings-title-mark{width:38px;height:38px;display:grid;place-items:center;flex:0 0 38px;border:1px solid #70d5a5;border-radius:10px;background:linear-gradient(145deg,#70d5a5,#70d5a5);color:#e0c15c}
+.standings-title-copy{display:flex;flex-direction:column;gap:2px}
+.standings-title-copy>span{font-size:8px;font-weight:800;letter-spacing:.16em;color:#70d5a5}
+.standings-title-copy h1{margin:0;color:var(--text-primary);font-size:20px;line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.standings-page-controls{margin-left:auto;display:flex;align-items:center;gap:9px}
+.standings-page-controls strong{min-width:48px;text-align:center;color:var(--text-secondary);font-size:10px;font-variant-numeric:tabular-nums}
+.standings-page-controls .competition-icon-btn{width:30px;height:30px}
+.standings-page-controls .competition-icon-btn:disabled,.standings-bottom-navigation button:disabled{opacity:.3;cursor:not-allowed}
+.standings-panel-paginated .competition-table-wrap{min-height:365px}
+.standings-panel-paginated .competition-table tbody tr{height:42px}
+.standings-panel-paginated .competition-table tbody td{padding-top:8px;padding-bottom:8px}
+.standings-empty{text-align:center!important;color:var(--text-secondary);padding:40px 10px!important}
+.standings-bottom-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;margin-top:8px;border-top:1px solid var(--border-subtle,#ffffff12)}
+.standings-bottom-navigation .competition-secondary-btn{display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:5px 10px;font-size:10px}
+.standings-page-dots{display:flex;align-items:center;justify-content:center;gap:6px}
+.standings-page-dots button{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#777;opacity:.45;cursor:pointer}
+.standings-page-dots button.active{width:18px;border-radius:5px;background:#70d5a5;opacity:1}
+@media(max-width:760px){.standings-panel-paginated{padding:11px 9px}.standings-panel-paginated .competition-table-wrap{min-height:340px}.standings-panel-paginated .competition-table{font-size:10px}.standings-title-copy h1{font-size:18px}}
+
+
+/* v14: Brazilian league-style standings with goals and last-five form */
+.standings-brazil-table-wrap{overflow-x:auto}
+.standings-brazil-table{min-width:860px;table-layout:auto}
+.standings-brazil-table th,.standings-brazil-table td{white-space:nowrap}
+.standings-brazil-table th:last-child,.standings-brazil-table td:last-child{text-align:center;min-width:132px}
+.standings-brazil-table .standings-points{font-weight:850;color:var(--text-primary)}
+.standings-form-list{display:flex;align-items:center;justify-content:center;gap:5px}
+.standings-form-dot{width:19px;height:19px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:850;line-height:1;color:#fff}
+.standings-form-dot.win,.standings-legend i.win{background:#269d59}
+.standings-form-dot.draw,.standings-legend i.draw{background:#f0f0f0;color:#333}
+.standings-form-dot.loss,.standings-legend i.loss{background:#d94343}
+.standings-form-dot.pending,.standings-legend i.pending{background:#328bd5}
+.standings-form-dot.analysis,.standings-legend i.analysis{background:#70d5a5;color:#70d5a5}
+.standings-form-dot.empty{background:#77777730;color:#999;border:1px solid #77777755}
+.standings-legend{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:11px 0 4px;border-bottom:1px solid var(--border-subtle,#ffffff12)}
+.standings-legend span{display:inline-flex;align-items:center;gap:5px;color:var(--text-secondary);font-size:10px}
+.standings-legend span b{font-weight:600;color:var(--text-primary)}
+.standings-legend i{display:inline-block;width:10px;height:10px;border-radius:50%}
+@media(max-width:760px){.standings-brazil-table{min-width:820px}.standings-legend{gap:9px}.standings-legend span{font-size:9px}}
+
+
+/* v15 - calendar generation, fixtures and match details */
+.calendar-heading-row{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.calendar-heading-row .competition-primary-btn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.calendar-empty-state{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;color:var(--text-secondary);padding:25px}
+.calendar-empty-state svg{color:#70d5a5}
+.calendar-empty-state b{color:var(--text-primary);font-size:14px}
+.calendar-empty-state span{max-width:440px;font-size:11px;line-height:1.5}
+.competition-fixture{display:grid;grid-template-columns:34px minmax(180px,1fr) auto auto 36px;align-items:center;gap:12px;min-height:58px}
+.fixture-score{min-width:42px;text-align:center;font-variant-numeric:tabular-nums;color:var(--text-primary)}
+.competition-fixture .competition-icon-btn{cursor:pointer}
+.match-back-btn{display:inline-flex;align-items:center;gap:6px;margin-bottom:10px}
+.match-detail-panel{padding:16px}
+.match-detail-status{display:flex;align-items:center;justify-content:space-between;color:var(--text-secondary);font-size:11px}
+.match-detail-teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;padding:26px 8px;text-align:center}
+.match-detail-teams>div{display:flex;flex-direction:column;gap:7px}
+.match-detail-teams>div span{font-size:9px;letter-spacing:.14em;color:var(--text-secondary);font-weight:800}
+.match-detail-teams>div b{font-size:clamp(14px,2vw,20px);color:var(--text-primary)}
+.match-detail-teams>strong{font-size:24px;font-weight:900;color:#70d5a5;white-space:nowrap}
+.match-detail-window{display:flex;align-items:center;justify-content:center;gap:7px;padding-top:12px;border-top:1px solid var(--border-subtle,#ffffff12);font-size:11px;color:var(--text-secondary)}
+.match-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.match-action-panel{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:15px}
+.match-action-panel h3{margin:0;font-size:14px;color:var(--text-primary)}
+.match-action-panel p{margin:0;color:var(--text-secondary);font-size:11px;line-height:1.5}
+.match-action-panel .competition-secondary-btn,.match-action-panel .competition-primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px}
+.match-action-label{display:flex;flex-direction:column;gap:6px;font-size:10px;color:var(--text-secondary)}
+.match-action-label input[type=file]{width:100%;font-size:10px;color:var(--text-secondary);padding:8px;border:1px solid var(--border-subtle,#ffffff18);border-radius:8px;background:#ffffff05}
+.match-action-label input:not([type=file]){min-height:34px;padding:8px 10px;border:1px solid var(--border-subtle,#ffffff18);border-radius:8px;background:#ffffff05;color:var(--text-primary)}
+.match-conflict-form{display:flex;flex-direction:column;gap:8px}
+.match-conflict-form textarea{min-height:72px;resize:vertical;padding:9px;border:1px solid var(--border-subtle,#ffffff18);border-radius:8px;background:#ffffff05;color:var(--text-primary);font:inherit;font-size:11px}
+.match-admin-evidence{display:flex;flex-direction:column;gap:7px;max-height:150px;overflow:auto}
+.match-admin-evidence>div{display:grid;grid-template-columns:1fr 1.5fr;gap:3px 8px;padding:8px;border:1px solid var(--border-subtle,#ffffff12);border-radius:7px;font-size:10px}
+.match-admin-evidence>div span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text-secondary)}
+.match-admin-evidence>div small{grid-column:1/-1;color:var(--text-secondary)}
+.competition-toast{position:fixed;right:22px;bottom:24px;z-index:1000;max-width:min(460px,calc(100vw - 36px));display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #70d5a566;border-radius:10px;background:#191811;color:#f5edcf;box-shadow:0 12px 34px #0009;font-size:11px}
+.competition-toast button{border:0;background:transparent;color:inherit;font-size:18px;cursor:pointer}
+@media(max-width:760px){.calendar-heading-row{flex-direction:column}.competition-fixture{grid-template-columns:26px minmax(120px,1fr) auto 32px;gap:7px}.competition-fixture .competition-status{display:none}.match-detail-grid{grid-template-columns:1fr}.match-detail-teams{gap:8px;padding:20px 0}.match-detail-teams>strong{font-size:19px}}
+
+
+/* v16 - compact calendar header and three fixture panels */
+.calendar-page-v16{gap:12px}
+.calendar-titlebar-v16{display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 2px}
+.calendar-title-icon-v16{width:42px;height:42px;display:grid;place-items:center;border:1px solid #70d5a555;border-radius:12px;background:linear-gradient(145deg,#70d5a522,#70d5a508);color:#70d5a5;flex:0 0 auto}
+.calendar-title-copy-v16{display:flex;flex-direction:column;gap:1px}
+.calendar-title-copy-v16>span{font-size:9px;letter-spacing:.15em;font-weight:900;color:#70d5a5}
+.calendar-title-copy-v16 h2{margin:0;font-size:21px;line-height:1.15;font-weight:850;color:var(--text-primary)}
+.calendar-generate-v16{margin-left:auto;display:inline-flex;align-items:center;gap:7px}
+.calendar-roundbar-v16{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px}
+.calendar-round-label-v16{display:flex;flex-direction:column;gap:2px;min-width:110px}
+.calendar-round-label-v16 strong{font-size:12px;letter-spacing:.04em;color:var(--text-primary)}
+.calendar-round-label-v16 span{font-size:10px;color:var(--text-secondary)}
+.calendar-roundbar-v16>.competition-status{margin-left:auto}
+.calendar-match-groups-v16{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.calendar-match-card-v16{min-width:0;padding:10px 11px}
+.calendar-match-card-heading-v16{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 2px 9px;margin-bottom:2px;border-bottom:1px solid var(--border-subtle,#ffffff18)}
+.calendar-match-card-heading-v16>div{display:flex;flex-direction:column;gap:2px}
+.calendar-match-card-heading-v16>div span{font-size:8px;letter-spacing:.13em;font-weight:900;color:#70d5a5}
+.calendar-match-card-heading-v16>div b{font-size:12px;color:var(--text-primary)}
+.calendar-match-card-heading-v16>small{font-size:9px;color:var(--text-secondary);white-space:nowrap}
+.calendar-match-list-v16{display:flex;flex-direction:column}
+.calendar-match-list-v16 .competition-fixture{grid-template-columns:22px minmax(0,1fr) auto 28px;gap:7px;min-height:48px;padding:3px 0;border-bottom:1px solid var(--border-subtle,#ffffff12)}
+.calendar-match-list-v16 .competition-fixture:last-child{border-bottom:0}
+.calendar-match-list-v16 .fixture-number{font-size:9px;color:var(--text-secondary)}
+.calendar-match-list-v16 .fixture-teams{display:flex;align-items:center;gap:5px;min-width:0;white-space:nowrap;overflow:hidden}
+.calendar-match-list-v16 .fixture-teams b{font-size:9px;overflow:hidden;text-overflow:ellipsis}
+.calendar-match-list-v16 .fixture-teams span{font-size:8px;color:var(--text-secondary);flex:0 0 auto}
+.calendar-match-list-v16 .fixture-score{display:block;justify-self:end;min-width:62px;text-align:center;font-size:10px;font-weight:850;white-space:nowrap}.calendar-match-list-v16 .fixture-score-pending{color:var(--text-secondary)}.calendar-match-list-v16 .fixture-score-na{color:#82b6ef;font-size:9px}.calendar-match-list-v16 .fixture-score-result{color:var(--text-primary)}
+.calendar-match-list-v16 .competition-icon-btn{width:27px;height:27px;min-width:27px;padding:0}
+@media(max-width:1150px){.calendar-match-groups-v16{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.calendar-match-groups-v16{grid-template-columns:1fr}.calendar-title-copy-v16 h2{font-size:18px}.calendar-roundbar-v16>.competition-status{font-size:9px}.calendar-match-list-v16 .competition-fixture{grid-template-columns:22px minmax(0,1fr) auto 28px}.calendar-match-list-v16 .fixture-score{min-width:58px;font-size:10px}}
+
+
+/* v17 - integrate the calendar title into the round selector */
+.calendar-page-v17{gap:12px}
+.calendar-roundbar-v17{display:grid;grid-template-columns:minmax(190px,1fr) auto minmax(190px,1fr);align-items:center;gap:12px;min-height:72px;padding:10px 14px}
+.calendar-roundbar-v17 .calendar-titlebar-v16{margin:0;min-height:0}
+.calendar-roundbar-v17 .calendar-title-icon-v16{width:40px;height:40px}
+.calendar-roundbar-v17 .calendar-title-copy-v16 h2{font-size:19px}
+.calendar-round-center-v17{display:flex;align-items:center;justify-content:center;gap:14px;grid-column:2;grid-row:1}
+.calendar-round-label-v17{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:112px;text-align:center}
+.calendar-round-label-v17 strong{font-size:12px;letter-spacing:.06em;color:var(--text-primary)}
+.calendar-round-label-v17 span{font-size:10px;color:var(--text-secondary)}
+.calendar-round-count-v17{justify-self:end;grid-column:3;grid-row:1;white-space:nowrap}
+.calendar-roundbar-empty-v17{display:flex;align-items:center}
+.calendar-roundbar-empty-v17 .calendar-generate-v16{margin-left:auto}
+@media(max-width:760px){
+ .calendar-roundbar-v17{grid-template-columns:1fr auto;row-gap:8px}
+ .calendar-roundbar-v17>.calendar-title-icon-v16{grid-column:1;grid-row:1}
+ .calendar-roundbar-v17>.calendar-title-copy-v16{grid-column:1;grid-row:1;margin-left:50px}
+ .calendar-round-center-v17{grid-column:1/-1;grid-row:2;justify-self:center}
+ .calendar-round-count-v17{grid-column:2;grid-row:1}
+}
+
+
+/* v18: calendar heading mirrors the League Table title treatment */
+.calendar-roundbar-v17 .calendar-heading-match{
+  min-height:48px;
+  margin:0;
+  gap:11px;
+  grid-column:1;
+  grid-row:1;
+}
+.calendar-roundbar-v17 .calendar-heading-match .standings-title-mark{
+  width:38px;height:38px;flex:0 0 38px;
+}
+.calendar-roundbar-v17 .calendar-heading-match .standings-title-copy h1{
+  font-size:20px;line-height:1.1;
+}
+.calendar-roundbar-empty-v17 .calendar-heading-match{margin:0}
+@media(max-width:760px){
+ .calendar-roundbar-v17 .calendar-heading-match{grid-column:1;grid-row:1}
+}
+
+
+/* v19: role-aware Match Details layout */
+.match-details-content{padding-top:0}
+.match-detail-panel{padding:14px 16px}
+.match-detail-topline{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding-bottom:10px;border-bottom:1px solid var(--border-subtle,#ffffff12)}
+.match-detail-topline .match-back-btn{margin:0;white-space:nowrap}
+.match-detail-heading{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.match-detail-heading span{font-size:8px;font-weight:800;letter-spacing:.16em;color:#70d5a5}
+.match-detail-heading h1{margin:0;color:var(--text-primary);font-size:18px;line-height:1.15;font-weight:800}
+.match-detail-topline .match-detail-status{display:flex;flex-direction:column;align-items:flex-end;gap:5px;white-space:nowrap}
+.match-action-panel button:disabled,.match-action-panel input:disabled{opacity:.45;cursor:not-allowed}
+.match-validated-note{color:#70d5a5;font-size:10px;font-weight:700}
+@media(max-width:700px){
+ .match-detail-topline{grid-template-columns:1fr auto;gap:9px}
+ .match-detail-heading{grid-column:1/-1;grid-row:1;align-items:flex-start;text-align:left}
+ .match-detail-topline .match-back-btn{grid-column:1;grid-row:2;width:max-content}
+ .match-detail-topline .match-detail-status{grid-column:2;grid-row:2}
+ .match-detail-grid{grid-template-columns:1fr}
+}
+
+/* v20: creator evidence review controls */
+.match-admin-evidence-view{display:flex;flex-direction:column;gap:8px;max-height:220px;overflow:auto}
+.match-admin-evidence-view .match-evidence-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border:1px solid var(--border-subtle,#ffffff18);border-radius:8px;background:#ffffff04}
+.match-evidence-item>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.match-evidence-item b{font-size:10px;color:#70d5a5;text-transform:uppercase}
+.match-evidence-item span{font-size:11px;color:var(--text-primary);overflow-wrap:anywhere}
+.match-evidence-item small{font-size:9px;color:var(--text-secondary)}
+.match-evidence-item a{font-size:10px;color:#70d5a5;font-weight:800;white-space:nowrap;text-decoration:none}
+.match-evidence-item a:hover{text-decoration:underline}
+
+/* v21: symmetrical score entry and admin review cards */
+.match-detail-grid{align-items:stretch}
+.match-detail-grid>.match-action-panel{min-width:0;min-height:0}
+.match-result-panel,.match-detail-grid>.match-action-panel:has(.match-evidence-trigger){display:grid;grid-template-rows:auto 42px 42px;align-content:start;gap:10px}
+.match-result-panel h3,.match-detail-grid>.match-action-panel:has(.match-evidence-trigger) h3{align-self:center}
+.match-score-fields{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;height:42px}
+.match-score-fields input{box-sizing:border-box;width:100%;height:40px;min-width:0;border:1px solid var(--border-subtle,#ffffff20);border-radius:8px;background:#ffffff05;color:var(--text-primary);font:700 16px inherit;text-align:center;padding:6px 10px}
+.match-score-fields input:focus{outline:1px solid #70d5a5;border-color:#70d5a5}
+.match-score-fields input:disabled{opacity:.55}
+.match-score-fields span{color:#70d5a5;font-size:18px;font-weight:900}
+.match-result-submit,.match-evidence-trigger,.match-detail-grid>.match-action-panel:has(.match-evidence-trigger)>.competition-primary-btn{height:42px;min-height:42px;width:100%;box-sizing:border-box}
+.match-evidence-modal-backdrop{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;background:#000b;backdrop-filter:blur(5px)}
+.match-evidence-modal{width:min(560px,100%);max-height:min(70vh,600px);overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 70px #0009}
+.match-evidence-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.match-evidence-modal-head h3{margin:0;color:var(--text-primary);font-size:16px}
+.match-evidence-empty{margin:4px 0;color:var(--text-secondary);font-size:12px}
+@media(max-width:700px){
+ .match-result-panel,.match-detail-grid>.match-action-panel:has(.match-evidence-trigger){grid-template-rows:auto 42px 42px}
+}
+
+/* v22: creator score save, reschedule approval and request status */
+.admin-review-panel{display:flex;flex-direction:column;gap:10px}
+.admin-review-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.admin-review-actions>button{width:100%;min-width:0;min-height:42px;height:42px;box-sizing:border-box}
+.admin-review-actions>button:disabled{opacity:.45;cursor:not-allowed}
+.reschedule-status-panel{display:flex;flex-direction:column;gap:12px}
+.reschedule-status-content{display:flex;align-items:center;gap:12px;min-height:42px;padding:10px 12px;border:1px solid var(--border-subtle,#ffffff20);border-radius:9px;background:#ffffff04;box-sizing:border-box}
+.reschedule-status-indicator{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#858585}
+.reschedule-status-indicator.is-requested{background:#70d5a5;box-shadow:0 0 10px #70d5a566}
+.reschedule-status-content>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.reschedule-status-content strong{font-size:12px;color:var(--text-primary)}
+.reschedule-status-content small{font-size:10px;color:var(--text-secondary)}
+@media(max-width:650px){.admin-review-actions{grid-template-columns:1fr}}
+
+/* v23: admin reschedule controls and status card */
+.admin-review-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.admin-review-actions>button{width:100%;height:42px;min-height:42px;box-sizing:border-box}
+.admin-review-actions>button:disabled{opacity:.45;cursor:not-allowed}
+.reschedule-status-panel{display:flex;flex-direction:column;gap:12px}
+.reschedule-status-content{display:flex;align-items:center;gap:12px;min-height:42px;padding:10px 12px;border:1px solid var(--border-subtle,#ffffff20);border-radius:9px;background:#ffffff04;box-sizing:border-box}
+.reschedule-status-indicator{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#858585}
+.reschedule-status-indicator.is-requested{background:#70d5a5;box-shadow:0 0 10px #70d5a566}
+.reschedule-status-content>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.reschedule-status-content strong{font-size:12px;color:var(--text-primary)}
+.reschedule-status-content small{font-size:10px;color:var(--text-secondary)}
+@media(max-width:650px){.admin-review-actions{grid-template-columns:1fr}}
+
+/* Calendar round closing and recovery fixtures */
+.calendar-round-actions{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-top:14px}
+.calendar-round-actions .competition-primary-btn{min-width:190px}
+.calendar-round-closed-note{font-size:12px;color:#9ca3af}
+.recovery-fixtures-panel{margin-top:14px;padding:16px}
+.recovery-fixtures-panel .calendar-match-card-heading-v16{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.recovery-fixtures-panel .calendar-match-card-heading-v16 span{display:block;color:#70d5a5;font-size:10px;font-weight:800;letter-spacing:1.2px}
+.recovery-fixtures-panel .calendar-match-card-heading-v16 b{display:block;font-size:15px;margin-top:3px}
+.recovery-fixtures-panel .calendar-match-card-heading-v16 small{color:#a1a1aa}
+
+/* Match status labels used by the calendar */
+.status-under-analysis{background:#c99b261a;color:#e0bd54}
+.calendar-round-actions .status-completed{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:8px}
+.calendar-update-round-btn{min-width:120px!important}
+
+/* v27 — round closure requires creator validation for every fixture */
+.calendar-close-round-control{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.calendar-close-round-control .competition-primary-btn:disabled{opacity:.38;cursor:not-allowed;filter:saturate(.35);box-shadow:none}
+.calendar-validation-count{font-size:10px;font-weight:700;letter-spacing:.15px}
+.calendar-validation-count.is-ready{color:#56c994}
+.calendar-validation-count.is-blocked{color:#e0bd54}
+.status-reschedule-requested{background:#c99b261a;color:#e0bd54}
+
+/* Calendar overview: every fixture exposes its validation state without opening details. */
+.calendar-match-list-v16 .status-under-analysis{background:#c99b261a;color:#e0bd54}
+.calendar-match-list-v16 .status-validated{background:#1b9a6418;color:#56c994}
+.calendar-match-list-v16 .status-rescheduled{background:#548bd018;color:#82b6ef}
+
+/* My Match: reuse the calendar's compact three-column fixture layout. */
+.my-matches-heading{margin:0 0 14px}
+.my-match-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.my-match-groups{margin-top:0}
+.my-match-empty{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:var(--text-secondary)}
+.my-match-empty b{color:var(--text-primary);font-size:14px}
+.my-match-empty span{font-size:12px}
+
+/* v32: My Match uses the same three-card step navigator as the calendar. */
+.my-match-stepbar{grid-template-columns:minmax(190px,1fr) auto minmax(190px,1fr)}
+.my-match-step-center{gap:14px}
+.my-match-step-center .calendar-round-label-v17{min-width:90px}
+.my-match-step-center .calendar-round-label-v17 strong{font-size:12px;letter-spacing:.08em}
+.my-match-step-groups{margin-top:0}
+@media(max-width:760px){
+  .my-match-stepbar{grid-template-columns:1fr auto;row-gap:8px}
+  .my-match-stepbar .calendar-heading-match{grid-column:1;grid-row:1}
+  .my-match-step-center{grid-column:1/-1;grid-row:2;justify-self:center}
+  .my-match-stepbar .calendar-round-count-v17{grid-column:2;grid-row:1}
+}
+
+/* Automatic bye-replacement fixtures: already validated by the system. */
+.fixture-auto-win{
+  min-width:42px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:5px 8px;
+  border:1px solid rgba(50,190,125,.22);
+  border-radius:8px;
+  background:rgba(30,150,95,.12);
+  color:#58c99a;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.06em;
+}
+
+/* My Match: compact fixture line with date, home/away and separated score */
+.my-match-fixture-row{grid-template-columns:28px 52px minmax(70px,1fr) 64px minmax(70px,1fr) auto 30px!important;gap:8px!important}
+.my-match-fixture-date{font-size:9px;color:var(--text-secondary);font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
+.my-match-team{font-size:9px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.my-match-home{text-align:right}.my-match-away{text-align:left}
+.my-match-score{min-width:64px!important;text-align:center!important;font-size:11px!important;font-weight:900!important;color:var(--text-primary)}
+.my-match-score i{font-style:normal;color:#70d5a5;padding:0 3px}
+.my-match-score-pending{min-width:64px!important;text-align:center!important;color:var(--text-secondary)!important;font-size:11px!important}
+.my-match-score-na{min-width:64px!important;text-align:center!important;color:#82b6ef!important;font-size:10px!important}
+.my-match-fixture-row .competition-status{white-space:nowrap}
+@media(max-width:760px){.my-match-fixture-row{grid-template-columns:22px 42px minmax(45px,1fr) 54px minmax(45px,1fr) 26px!important;gap:5px!important}.my-match-fixture-row .competition-status{display:none!important}.my-match-team{font-size:8px}.my-match-score,.my-match-score-pending,.my-match-score-na{min-width:54px!important;font-size:10px!important}.my-match-fixture-date{font-size:8px}}
+
+
+/* v44 — align the real club crest with the original badge slots */
+.competition-club-badge.creator-badge-frame{width:76px;height:76px;flex:0 0 76px;border:0;border-radius:0;background:transparent;overflow:visible;display:grid;place-items:center;color:inherit}
+.competition-club-badge.creator-badge-frame .club-badge{width:76px;height:76px;display:block}
+.competition-club-creator{gap:5px}
+.competition-club-creator>strong{display:block;max-width:150px;text-align:center;line-height:1.25;white-space:normal}
+.competition-participant-card .participant-creator-badge{width:42px;height:42px;flex:0 0 42px;border:0;border-radius:0;background:transparent;overflow:visible;display:grid;place-items:center}
+.competition-participant-card .participant-creator-badge .club-badge{width:42px;height:42px;display:block}
+.participant-friend-id{display:inline-flex;align-items:center;gap:5px;max-width:100%;width:max-content;padding:3px 6px;border:1px solid #70d5a555;border-radius:5px;background:#70d5a50c;color:#70d5a5;font-size:9px;line-height:1.2;cursor:pointer}
+.participant-friend-id span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:145px;font-variant-numeric:tabular-nums}
+.participant-friend-id em{font-size:8px;font-style:normal;font-weight:800;opacity:.8}
+.participant-friend-id:hover,.participant-friend-id.copied{border-color:#58c99488;color:#79d9aa;background:#58c99412}
+.standings-brazil-table th:nth-child(2),.standings-brazil-table td:nth-child(2){width:42px;text-align:center;padding-left:5px;padding-right:5px}
+.standings-club-badge-cell .club-badge{display:block;width:32px;height:32px}
+.standings-robot-mark{display:grid;place-items:center;width:28px;height:28px;border:1px dashed #70d5a566;border-radius:50%;color:#70d5a5}
+.standings-robot-mark svg{width:14px;height:14px}
+
+/* v48 — one compact shared calendar list and role-specific match access */
+.calendar-single-list{padding:12px 14px}.calendar-single-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 2px 10px;border-bottom:1px solid var(--border)}.calendar-single-list-head>div:first-child{display:grid;gap:3px}.calendar-single-list-head>div:first-child span{font-size:8px;font-weight:900;letter-spacing:.13em;color:#70d5a5}.calendar-single-list-head>div:first-child b{font-size:12px}.calendar-single-pager{display:flex;align-items:center;gap:8px}.calendar-single-pager small{min-width:34px;text-align:center;color:var(--text-secondary);font-size:10px}.calendar-single-rows{display:grid}.calendar-shared-fixture{display:grid;grid-template-columns:48px 34px minmax(80px,1fr) 24px 10px 24px minmax(80px,1fr) 34px 30px;align-items:center;gap:8px;min-height:58px;padding:5px 2px;border-bottom:1px solid var(--border);font-size:10px}.calendar-shared-fixture:last-child{border-bottom:0}.calendar-shared-fixture>time{font-size:9px;color:var(--text-secondary);font-weight:800}.calendar-shared-fixture .competition-club-badge.creator-badge-frame{width:34px;height:34px;flex-basis:34px}.calendar-shared-fixture .competition-club-badge.creator-badge-frame .club-badge{width:34px;height:34px}.calendar-side-team{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.calendar-inline-score{text-align:center;white-space:nowrap;color:var(--text-primary);font-size:11px}.calendar-score-x{text-align:center;color:var(--text-secondary);font-size:10px}.calendar-shared-fixture.is-locked{opacity:.72}.calendar-match-locked{display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--border);border-radius:7px;color:var(--text-secondary);background:#ffffff05}.match-role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.match-role-grid .match-action-panel{display:grid;align-content:start;gap:10px}.match-proposal-card{display:grid;gap:4px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:#ffffff05}.match-proposal-card b{font-size:15px;color:#70d5a5}.match-proposal-card small{font-size:9px;color:var(--text-secondary)}.match-action-panel>p{font-size:11px;color:var(--text-secondary);line-height:1.5}.match-role-grid .match-score-fields{margin:4px 0}.match-role-grid .competition-primary-btn,.match-role-grid .competition-secondary-btn{width:100%}
+@media(max-width:760px){.calendar-shared-fixture{grid-template-columns:38px 27px minmax(42px,1fr) 18px 7px 18px minmax(42px,1fr) 27px 26px;gap:4px;min-height:52px}.calendar-shared-fixture .competition-club-badge.creator-badge-frame,.calendar-shared-fixture .competition-club-badge{width:27px;height:27px;flex-basis:27px}.calendar-shared-fixture .competition-club-badge.creator-badge-frame .club-badge{width:27px;height:27px}.calendar-inline-score{font-size:9px}.calendar-side-team{font-size:8px}.calendar-shared-fixture>time{font-size:8px}.match-role-grid{grid-template-columns:1fr}}
+
+/* My Match deliberately shares the exact Calendar fixture layout. */
+
+
+/* Competition hub header aligned with the Album Collection visual system */
+.competition-hub {
+  --competition-green: #69d99b;
+  padding: 0 0 22px;
+}
+.competition-hub .competition-page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 0;
+  margin: 0 0 18px;
+}
+.competition-hub .competition-heading-copy { min-width: 0; }
+.competition-hub .competition-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7fa18a;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .18em;
+}
+.competition-hub .competition-eyebrow svg { color: var(--competition-green); }
+.competition-hub .competition-page-heading h1 {
+  margin: 5px 0 3px;
+  color: #edf3ee;
+  font: 700 clamp(25px, 2.5vw, 36px)/.95 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  letter-spacing: .01em;
+}
+.competition-hub .competition-page-heading p {
+  margin: 0;
+  color: #839187;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.competition-hub .competition-heading-actions { display: flex; align-items: center; gap: 9px; }
+.competition-hub .competition-primary-btn {
+  min-height: 30px;
+  padding: 0 12px;
+  border: 1px solid rgba(105,217,155,.3);
+  border-radius: 5px;
+  background: linear-gradient(110deg, #277e4d, #69d99b);
+  color: #07140c;
+  box-shadow: 0 5px 16px rgba(105,217,155,.12);
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: .08em;
+}
+.competition-hub .competition-primary-btn:hover:not(:disabled) { filter: brightness(1.08); transform: translateY(-1px); }
+.competition-hub .competition-primary-btn:disabled { opacity: .55; }
+.competition-hub-list-panel { padding: 12px; }
+.competition-hub-list-panel .competition-toolbar { margin: 0 0 12px; }
+@media (max-width: 760px) {
+  .competition-hub { padding: 0 0 18px; }
+  .competition-hub .competition-page-heading { align-items: flex-start; flex-direction: row; gap: 10px; margin-bottom: 13px; }
+  .competition-hub .competition-page-heading h1 { font-size: 27px; }
+  .competition-hub .competition-page-heading p { max-width: 245px; font-size: 8px; }
+  .competition-hub .competition-primary-btn { min-height: 29px; padding: 0 8px; font-size: 7px; white-space: nowrap; }
+  .competition-hub-list-panel { padding: 9px; }
+}
+@media (max-width: 420px) {
+  .competition-hub .competition-page-heading { flex-direction: column; align-items: flex-start; }
+}
+
+
+/* Create Competition visual refinement: match the Competition hub header and use a lighter, calmer surface. */
+.competition-create-heading{align-items:flex-start;margin-bottom:18px;padding:0 0 2px}
+.competition-create-heading .competition-heading-copy{display:grid;gap:0}
+.competition-create-heading .competition-eyebrow{color:#70d5a5}
+.competition-create-heading h1{margin:6px 0 3px;font-size:clamp(25px,2.6vw,34px);letter-spacing:-.7px}
+.competition-create-heading p{color:var(--text-secondary);font-size:13px;line-height:1.5}
+.competition-create .competition-form-panel-wide{background:linear-gradient(145deg,rgba(24,43,32,.72),rgba(15,27,21,.82));border-color:rgba(112,213,165,.16);box-shadow:0 10px 28px rgba(0,0,0,.10)}
+.competition-create .competition-create-card-heading{justify-content:flex-start;margin-bottom:12px}
+.competition-create .competition-create-card-heading h2{font-size:16px;color:var(--text-primary)}
+.competition-create .competition-create-card-heading p{font-size:11px;color:var(--text-secondary)}
+.competition-create .competition-field input,.competition-create .competition-field select,.competition-create .competition-floating-trigger{background:rgba(5,17,11,.58);border-color:rgba(112,213,165,.13)}
+.competition-create .competition-field input:focus,.competition-create .competition-field select:focus,.competition-create .competition-floating-trigger:hover,.competition-create .competition-floating-select.is-open .competition-floating-trigger{border-color:#70d5a5}
+.competition-create .competition-choice-row button.selected,.competition-create .competition-weekday.selected{border-color:#70d5a5;background:rgba(112,213,165,.14);color:#8be0b4}
+.competition-create .competition-inline-capacity{border-color:rgba(112,213,165,.28);background:rgba(112,213,165,.07)}
+.competition-create .competition-inline-capacity strong,.competition-create .competition-season-option.selected,.competition-create .competition-season-current{color:#70d5a5}
+.competition-create .competition-form-actions{background:rgba(14,27,20,.96);border-top-color:rgba(112,213,165,.12);box-shadow:0 -8px 18px rgba(0,0,0,.10)}
+.competition-create .competition-primary-btn{border:1px solid #70d5a5;background:linear-gradient(135deg,#70d5a5,#35b879);color:#082014;box-shadow:0 5px 16px rgba(53,184,121,.14)}
+.competition-create .competition-primary-btn:disabled{border-color:rgba(112,213,165,.24);background:rgba(112,213,165,.22);color:rgba(230,255,241,.55)}
+.competition-create .competition-secondary-btn{background:rgba(255,255,255,.035)}
+.competition-create .competition-floating-menu button:hover,.competition-create .competition-floating-menu button.selected{background:rgba(112,213,165,.14);color:#8be0b4}
+.competition-create .competition-floating-menu{background:#14231a;border-color:rgba(112,213,165,.28)}
+@media(max-width:760px){.competition-create-heading{margin-bottom:12px}}
+
+/* v50 — calendar fixtures: home team | centered score | away team | details. */
+.calendar-shared-fixture{
+  display:grid;
+  grid-template-columns:52px minmax(0,1fr) 92px minmax(0,1fr) 32px;
+  align-items:center;
+  gap:12px;
+  min-height:62px;
+  padding:7px 4px;
+  border-bottom:1px solid var(--border);
+  font-size:11px;
+}
+.calendar-shared-fixture>time{font-size:9px;color:var(--text-secondary);font-weight:800;white-space:nowrap}
+.calendar-home-team,.calendar-away-team{display:flex;align-items:center;gap:9px;min-width:0}
+.calendar-away-team{justify-content:flex-end}
+.calendar-home-team .calendar-side-team,.calendar-away-team .calendar-side-team{font-size:11px;font-weight:750}
+.calendar-shared-fixture .competition-club-badge.creator-badge-frame,
+.calendar-shared-fixture .competition-club-badge{width:34px;height:34px;flex:0 0 34px}
+.calendar-shared-fixture .competition-club-badge.creator-badge-frame .club-badge{width:34px;height:34px}
+.calendar-inline-score{justify-self:center;min-width:76px;text-align:center;white-space:nowrap;color:var(--text-primary);font-size:13px;font-weight:900;font-variant-numeric:tabular-nums}
+.calendar-inline-score.is-rescheduled{color:#82b6ef;font-size:11px}
+.calendar-shared-fixture>.competition-icon-btn,.calendar-shared-fixture>.calendar-match-locked{justify-self:end}
+@media(max-width:760px){
+ .calendar-shared-fixture{grid-template-columns:38px minmax(0,1fr) 64px minmax(0,1fr) 26px;gap:5px;min-height:54px;padding:5px 1px}
+ .calendar-home-team,.calendar-away-team{gap:4px}
+ .calendar-shared-fixture .competition-club-badge.creator-badge-frame,.calendar-shared-fixture .competition-club-badge{width:26px;height:26px;flex-basis:26px}
+ .calendar-shared-fixture .competition-club-badge.creator-badge-frame .club-badge{width:26px;height:26px}
+ .calendar-home-team .calendar-side-team,.calendar-away-team .calendar-side-team{font-size:8px}
+ .calendar-shared-fixture>time{font-size:8px}
+ .calendar-inline-score{min-width:58px;font-size:10px}
+ .calendar-shared-fixture>.competition-icon-btn,.calendar-shared-fixture>.calendar-match-locked{width:25px;height:25px;min-width:25px}
+}
+
+
+/* My Match: keep the title header clean; move step navigation into the fixtures list header. */
+.my-match-stepbar{grid-template-columns:minmax(0,1fr) auto;}
+.my-match-stepbar-spacer{display:block;min-width:1px;}
+.my-match-step-pager{gap:9px;}
+.my-match-step-pager small{min-width:76px;font-size:10px;font-weight:800;letter-spacing:.07em;color:var(--text-primary);white-space:nowrap;}
+@media(max-width:760px){.my-match-stepbar{grid-template-columns:1fr auto}.my-match-stepbar-spacer{display:none}.my-match-step-pager small{min-width:68px;font-size:9px}}
+
+/* Standings refinement: adjacent club identity, equal stat columns and round movement */
+.standings-brazil-table{width:100%;min-width:900px;table-layout:fixed}
+.standings-brazil-table th,.standings-brazil-table td{width:auto;text-align:center;padding-left:8px;padding-right:8px}
+.standings-brazil-table th:nth-child(1),.standings-brazil-table td:nth-child(1){width:7%;text-align:center}
+.standings-brazil-table{width:100%;table-layout:fixed}
+.standings-brazil-table th:nth-child(1),.standings-brazil-table td:nth-child(1){width:7%;text-align:center}
+.standings-brazil-table th:nth-child(2),.standings-brazil-table td:nth-child(2){width:28%;text-align:left}
+.standings-brazil-table th:nth-child(3),.standings-brazil-table td:nth-child(3),
+.standings-brazil-table th:nth-child(4),.standings-brazil-table td:nth-child(4),
+.standings-brazil-table th:nth-child(5),.standings-brazil-table td:nth-child(5),
+.standings-brazil-table th:nth-child(6),.standings-brazil-table td:nth-child(6),
+.standings-brazil-table th:nth-child(7),.standings-brazil-table td:nth-child(7),
+.standings-brazil-table th:nth-child(8),.standings-brazil-table td:nth-child(8),
+.standings-brazil-table th:nth-child(9),.standings-brazil-table td:nth-child(9),
+.standings-brazil-table th:nth-child(10),.standings-brazil-table td:nth-child(10){width:6.5%;text-align:center}
+.standings-brazil-table th:nth-child(11),.standings-brazil-table td:nth-child(11){width:13%;text-align:center;min-width:0}
+.standings-brazil-table .standings-club-cell{display:flex;align-items:center;gap:10px;min-width:0}
+.standings-club-cell .club-badge{display:block;width:32px;height:32px;flex:0 0 32px}
+.standings-club-cell strong{display:block;overflow:visible;text-overflow:clip;white-space:normal;overflow-wrap:anywhere;font-size:12px;line-height:1.25}
+.standings-brazil-table tbody tr.bottom-position{background:rgba(239,98,98,.075)}
+.standings-brazil-table tbody tr.bottom-position .table-rank{color:#ef7777}
+.standings-brazil-table tbody tr.bottom-position td:first-child{border-left:2px solid rgba(239,98,98,.65)}
+.standings-brazil-table tbody tr.top-position{background:rgba(53,199,123,.075)}
+.standings-brazil-table tbody tr.top-position .table-rank{color:#55d995}
+.standings-brazil-table tbody tr.top-position td:first-child{border-left:2px solid rgba(53,199,123,.75)}
+.standings-rank-cell{white-space:nowrap}
+.standings-rank-cell svg{vertical-align:middle;margin-left:6px}
+.standings-movement-up{color:#35c77b}.standings-movement-down{color:#ef6262}.standings-movement-same{color:#7c8b84;opacity:.7}
+@media(max-width:760px){.standings-brazil-table{min-width:900px}.standings-club-cell strong{font-size:10px}}

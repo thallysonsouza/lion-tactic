@@ -1,0 +1,2 @@
+import { Activity, CircleHelp, Github } from 'lucide-react'
+export function BottomPanel(){return <footer className="bottom-panel"><div className="bottom-brand"><span className="bottom-brand-dot"/> LIONTACTIC <span className="bottom-muted">FOOTBALL INTELLIGENCE PLATFORM</span></div><div className="bottom-center"><Activity size={13}/><span>ALL SYSTEMS NORMAL</span></div><div className="bottom-links"><span>BUILD 2.0.0</span><button aria-label="Ajuda"><CircleHelp size={14}/></button><button aria-label="GitHub"><Github size={14}/></button></div></footer>}
